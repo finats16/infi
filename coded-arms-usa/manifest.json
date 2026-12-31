@@ -1,0 +1,66 @@
+{
+  "name": "Coded Arms (USA)",
+  "system": "psp",
+  "file": "coded-arms-usa.zip",
+  "size": 109742563,
+  "md5": "e505737d0deed85170d47082bc259938",
+  "uncompressedSize": 183631872,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "coded-arms-usa.zip.part000",
+      "size": 10485760,
+      "md5": "2ccb138fb4bf9e5c7b89087f4bbd7b77"
+    },
+    {
+      "name": "coded-arms-usa.zip.part001",
+      "size": 10485760,
+      "md5": "b5ebd00236d09857a14a4d761ea842fe"
+    },
+    {
+      "name": "coded-arms-usa.zip.part002",
+      "size": 10485760,
+      "md5": "ea653416dddc9faa00edcf5856a8857f"
+    },
+    {
+      "name": "coded-arms-usa.zip.part003",
+      "size": 10485760,
+      "md5": "3b4d957e59590be9ca81459b4918851d"
+    },
+    {
+      "name": "coded-arms-usa.zip.part004",
+      "size": 10485760,
+      "md5": "1a59a4c61ad61c6f5018fc91b2c90545"
+    },
+    {
+      "name": "coded-arms-usa.zip.part005",
+      "size": 10485760,
+      "md5": "d05999506a19cfc746bdcb84c8138f9a"
+    },
+    {
+      "name": "coded-arms-usa.zip.part006",
+      "size": 10485760,
+      "md5": "5598e2fd1074f9e0ba43ecdab5ef4550"
+    },
+    {
+      "name": "coded-arms-usa.zip.part007",
+      "size": 10485760,
+      "md5": "714ce9c000b1faa25d966390f3ac9dc8"
+    },
+    {
+      "name": "coded-arms-usa.zip.part008",
+      "size": 10485760,
+      "md5": "74c2660cfd45af399d8f56f38206ab41"
+    },
+    {
+      "name": "coded-arms-usa.zip.part009",
+      "size": 10485760,
+      "md5": "0359b62da1e776995bfecf57b5a379cf"
+    },
+    {
+      "name": "coded-arms-usa.zip.part010",
+      "size": 4884963,
+      "md5": "64c7a526b0b934141eccad8f0c3bdbe9"
+    }
+  ]
+}
