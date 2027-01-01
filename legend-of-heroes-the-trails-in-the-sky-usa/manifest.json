@@ -1,0 +1,576 @@
+{
+  "name": "Legend of Heroes The - Trails in the Sky (USA)",
+  "system": "psp",
+  "file": "legend-of-heroes-the-trails-in-the-sky-usa.zip",
+  "size": 1179735296,
+  "md5": "225cabcf6257044f9f37a690821c6600",
+  "uncompressedSize": 1421639680,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part000",
+      "size": 10485760,
+      "md5": "6aa83ea32e71749c04eb06f38c0afeec"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part001",
+      "size": 10485760,
+      "md5": "d6ddb8635a699c3feb20f1218c0248c6"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part002",
+      "size": 10485760,
+      "md5": "e27c012a03d33ff4a87684c9bae4a821"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part003",
+      "size": 10485760,
+      "md5": "89fe813cdfc2295a72eb680c0af767c8"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part004",
+      "size": 10485760,
+      "md5": "f7b4ec195ab2c508f16493dd8904b733"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part005",
+      "size": 10485760,
+      "md5": "c0848544f00b599f269041cb6f8eeec9"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part006",
+      "size": 10485760,
+      "md5": "e31e62888b0d114b7a23219042c6ff70"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part007",
+      "size": 10485760,
+      "md5": "a8a196ea7f5f49653ea9f4b5c1e0cbe1"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part008",
+      "size": 10485760,
+      "md5": "4bb32e35f519f6ecacf917714091d369"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part009",
+      "size": 10485760,
+      "md5": "0799f159e14c33c30e0427d1e51ecaed"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part010",
+      "size": 10485760,
+      "md5": "652368d22d667505ca04bd9c9fdbee4a"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part011",
+      "size": 10485760,
+      "md5": "8dd87cd0df301f2ac03752e52304accc"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part012",
+      "size": 10485760,
+      "md5": "2e069218683b420aabbc84484026cedc"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part013",
+      "size": 10485760,
+      "md5": "fcd85160970ead0f69a0064c02201fa9"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part014",
+      "size": 10485760,
+      "md5": "096c4b1b8a713687d167ee7aacca5df1"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part015",
+      "size": 10485760,
+      "md5": "5615060cf0bfe3b2a0e02fe271cba8e7"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part016",
+      "size": 10485760,
+      "md5": "4ffa385379b089085670e02e0dbd6da1"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part017",
+      "size": 10485760,
+      "md5": "ddb6e84d9a22e1f036669da64c9cbcdb"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part018",
+      "size": 10485760,
+      "md5": "fa89e80327a0659bb1246978241397d2"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part019",
+      "size": 10485760,
+      "md5": "9ed4fca530c690bc17bb439243c35587"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part020",
+      "size": 10485760,
+      "md5": "852754222232658bf00313191941bbdf"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part021",
+      "size": 10485760,
+      "md5": "44062e2cdc9b75af14c7dd41037a42e6"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part022",
+      "size": 10485760,
+      "md5": "d7671a0b8757c9fdc3618f96b0554230"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part023",
+      "size": 10485760,
+      "md5": "b7898fbd1bb33a96bf2918172801d0c5"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part024",
+      "size": 10485760,
+      "md5": "17b1563cf30181d8b74d1b45f539288c"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part025",
+      "size": 10485760,
+      "md5": "e67c2e84f9b01ad6a4fe373edc0ac8f0"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part026",
+      "size": 10485760,
+      "md5": "f07f5d8c2086ecbca1a23fa9ebd9b3e7"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part027",
+      "size": 10485760,
+      "md5": "b040a2d34b58c719501c10d61c63203a"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part028",
+      "size": 10485760,
+      "md5": "288ac92104b6231d5f359f87611ac76b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part029",
+      "size": 10485760,
+      "md5": "a57ab29d8356790a32f1bbbeec72b5e1"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part030",
+      "size": 10485760,
+      "md5": "cce3e843c52cd56eca9f55114102dae4"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part031",
+      "size": 10485760,
+      "md5": "f9c149ff689087932aafe2b3e5b355a2"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part032",
+      "size": 10485760,
+      "md5": "2d2d6c559b547d5850f610d9e80e032b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part033",
+      "size": 10485760,
+      "md5": "c153ed3e2465d3bdf19852283d90c121"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part034",
+      "size": 10485760,
+      "md5": "9d9d9dc5ffe46f4e9483b5aee8b73f8f"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part035",
+      "size": 10485760,
+      "md5": "0a2a047e4d7aca682a5f95fa4c96617b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part036",
+      "size": 10485760,
+      "md5": "ae173774fa2b7fe2181c16a7ca24dc6b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part037",
+      "size": 10485760,
+      "md5": "dfd3a85b8eaa2e2c546b8a90bdec0283"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part038",
+      "size": 10485760,
+      "md5": "ee9f9e1f61d595814b02ed0ceb158352"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part039",
+      "size": 10485760,
+      "md5": "ad992a59fd3c0c8f54a5c2469143ab6a"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part040",
+      "size": 10485760,
+      "md5": "fc23417ada3348335e9dfcd502a2b9de"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part041",
+      "size": 10485760,
+      "md5": "2394b7a88885b5ec084ab96696e1dde1"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part042",
+      "size": 10485760,
+      "md5": "b66c83a8daab0eab992fd4a9b56631e4"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part043",
+      "size": 10485760,
+      "md5": "0725ba837635ddf1cd768d2845e6fb13"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part044",
+      "size": 10485760,
+      "md5": "061ab834dccd8a315f2b2ef7fa5434ca"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part045",
+      "size": 10485760,
+      "md5": "904fdd0d2adf79cd0da29a8f25dae87b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part046",
+      "size": 10485760,
+      "md5": "f2accb12904f95f60d04e0519158f97d"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part047",
+      "size": 10485760,
+      "md5": "8f809f5a5c8401e1172d0625bb8711e6"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part048",
+      "size": 10485760,
+      "md5": "910ecf8f65a1fd413645d95d94fd5e9e"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part049",
+      "size": 10485760,
+      "md5": "f3de1b66e348361ff250aa0a06f97e39"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part050",
+      "size": 10485760,
+      "md5": "7886af1e1a04e5436a8eed308f9cd3dd"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part051",
+      "size": 10485760,
+      "md5": "95a4a81e99147ac3f245616969968eb8"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part052",
+      "size": 10485760,
+      "md5": "b3bdf30d0a176b7ba08443b0906bb758"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part053",
+      "size": 10485760,
+      "md5": "47b09b2fa6870f857823f2f5c5078060"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part054",
+      "size": 10485760,
+      "md5": "186ade5897f084a67773cb67e8ad95d9"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part055",
+      "size": 10485760,
+      "md5": "540413d74d6367b8aa7626334c812c5b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part056",
+      "size": 10485760,
+      "md5": "2878485d8f7471a2ff4c97cbffd8dea2"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part057",
+      "size": 10485760,
+      "md5": "7c68a27c7c823e4cae3479380a34f93c"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part058",
+      "size": 10485760,
+      "md5": "5e022c2a235d4a0e541a51924c861ac5"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part059",
+      "size": 10485760,
+      "md5": "70ea1e879d6c2b09a8853eb7789e62a0"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part060",
+      "size": 10485760,
+      "md5": "0ff1df021a3809c8a92db1357a602a3b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part061",
+      "size": 10485760,
+      "md5": "19ea4b118a62d2f4173a2ad1b304b0b3"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part062",
+      "size": 10485760,
+      "md5": "a24ba95063f1679dfaa961290aa2837d"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part063",
+      "size": 10485760,
+      "md5": "69567568f9dff69ef75364584fafd7e6"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part064",
+      "size": 10485760,
+      "md5": "0854296749b8043d22d1f2d1cb1a7a93"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part065",
+      "size": 10485760,
+      "md5": "936532acd44bc88ed36f392ef80dd84e"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part066",
+      "size": 10485760,
+      "md5": "541db2b2291017b636c907b783b048db"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part067",
+      "size": 10485760,
+      "md5": "006a5e55db816198ac4cd0047b07bdf2"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part068",
+      "size": 10485760,
+      "md5": "336ad76de24db5f1dca9becea15d2c2f"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part069",
+      "size": 10485760,
+      "md5": "65ed895dce7d77ba936ba312c6442de4"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part070",
+      "size": 10485760,
+      "md5": "5cdfc88d8805e9db719f041118bed336"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part071",
+      "size": 10485760,
+      "md5": "dcd7c2e1ee0a9b21123882e61c59d7c1"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part072",
+      "size": 10485760,
+      "md5": "2e93a0fcd7853e884d269d0e2b400e3a"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part073",
+      "size": 10485760,
+      "md5": "f889748cd848c0bc74db3631cfc7dc7e"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part074",
+      "size": 10485760,
+      "md5": "151d056ece08e9eb3ce47913b238e56e"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part075",
+      "size": 10485760,
+      "md5": "7bb2522fb1add8c5a00d7526fdd6c4a4"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part076",
+      "size": 10485760,
+      "md5": "49bb591293c976e06edfe788bb1bcc76"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part077",
+      "size": 10485760,
+      "md5": "a652b7713a5d30f87700992ba27f8024"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part078",
+      "size": 10485760,
+      "md5": "ac6ef868936d4981ac2a4e5112ab3f80"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part079",
+      "size": 10485760,
+      "md5": "020bbdf1fb162e6f89ed88b589372ab1"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part080",
+      "size": 10485760,
+      "md5": "54d1f3a93bc168b9d866948240619a2a"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part081",
+      "size": 10485760,
+      "md5": "0701584bbb84a08d03d96c1ae1462074"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part082",
+      "size": 10485760,
+      "md5": "298921d91bcd7418b8ca560f7cd195d1"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part083",
+      "size": 10485760,
+      "md5": "6c2647f7913b9978ec6dbfa1bed68ce2"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part084",
+      "size": 10485760,
+      "md5": "ee27b31bc17e7b8751467fb0940d728e"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part085",
+      "size": 10485760,
+      "md5": "59c4b4daa9dd7ccfcb5e4c73e65d174f"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part086",
+      "size": 10485760,
+      "md5": "47a01acaffefd67a0a9d8b4dee0ea09f"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part087",
+      "size": 10485760,
+      "md5": "13d0b52020e71e25d8b607806b6640cb"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part088",
+      "size": 10485760,
+      "md5": "adea1330338adf685fc7116c7fa3f43f"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part089",
+      "size": 10485760,
+      "md5": "6c7264b22ada27a60e58319aa95c33a9"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part090",
+      "size": 10485760,
+      "md5": "c56744df53219402f3a4feb34901331a"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part091",
+      "size": 10485760,
+      "md5": "7a97a75076980bf7daf8af3432efbc84"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part092",
+      "size": 10485760,
+      "md5": "5e6b4da368471e96c5ff004b53953653"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part093",
+      "size": 10485760,
+      "md5": "f0498382ac7c3e545f84e4a8fda808ef"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part094",
+      "size": 10485760,
+      "md5": "a30ce806f59914d22fb7686a739865af"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part095",
+      "size": 10485760,
+      "md5": "b966931b637fbd45b8d8ed19d7f00193"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part096",
+      "size": 10485760,
+      "md5": "e788f402bc75e3c2927230735b00b463"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part097",
+      "size": 10485760,
+      "md5": "c58ec9f3876ea28e326b3332fcccac3c"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part098",
+      "size": 10485760,
+      "md5": "0e228b60e23ed68654f2c52e7cc9269f"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part099",
+      "size": 10485760,
+      "md5": "34c46a9ec02707c261210c7530a8a7d8"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part100",
+      "size": 10485760,
+      "md5": "d1f8679e9fdfe191550c34e872895c5e"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part101",
+      "size": 10485760,
+      "md5": "aa78bf998463b38a1aa80b80fe65eaf9"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part102",
+      "size": 10485760,
+      "md5": "08e1b826ac64e1678763ca599e7b917b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part103",
+      "size": 10485760,
+      "md5": "16d7f29f4ec35c77b2cf161c298b0804"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part104",
+      "size": 10485760,
+      "md5": "a3d24dc03c0cd5725322c20d27e2766d"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part105",
+      "size": 10485760,
+      "md5": "2ff0929fd698241a921f645f16134b52"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part106",
+      "size": 10485760,
+      "md5": "9152b65a5d9febf227d4adc1232a586c"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part107",
+      "size": 10485760,
+      "md5": "54d074e061d5f4a5848c8e06cf33719c"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part108",
+      "size": 10485760,
+      "md5": "2156fdc161c9c88666f39fbc1c69f05b"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part109",
+      "size": 10485760,
+      "md5": "8a846d40a319c9443d1eb3dfd8ff91b7"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part110",
+      "size": 10485760,
+      "md5": "6627c55914d2e7b2d9fde69890bdc723"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part111",
+      "size": 10485760,
+      "md5": "4adec176e22a7305f629e95866f4ad57"
+    },
+    {
+      "name": "legend-of-heroes-the-trails-in-the-sky-usa.zip.part112",
+      "size": 5330176,
+      "md5": "5e06c8408db942d3d5e38039da1feaed"
+    }
+  ]
+}
