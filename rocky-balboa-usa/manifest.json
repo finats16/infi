@@ -1,0 +1,146 @@
+{
+  "name": "Rocky Balboa (USA)",
+  "system": "psp",
+  "file": "rocky-balboa-usa.zip",
+  "size": 278306854,
+  "md5": "9244c82efb2d3502bd40362190c3929c",
+  "uncompressedSize": 906330112,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "rocky-balboa-usa.zip.part000",
+      "size": 10485760,
+      "md5": "697e4f0d33d32ca573621449f9ddfc57"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part001",
+      "size": 10485760,
+      "md5": "c6fb8b0cbfd26549c7ed2799428a495a"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part002",
+      "size": 10485760,
+      "md5": "06be82bc5a582cacab3a9f84395b330b"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part003",
+      "size": 10485760,
+      "md5": "7c94dd12516660a869d56f23ae543abe"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part004",
+      "size": 10485760,
+      "md5": "eb94f8b3af24ebfab0bdb7dc7dc739f0"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part005",
+      "size": 10485760,
+      "md5": "45c6e0ed638372ee692975dfd9b65b25"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part006",
+      "size": 10485760,
+      "md5": "aeec54e479e4cd705ab5eeef86fbb7f1"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part007",
+      "size": 10485760,
+      "md5": "74dfc24f1a1456eabc60a9b0dfa2390e"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part008",
+      "size": 10485760,
+      "md5": "851c08b1cd1520aa1253b3b1b97ea421"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part009",
+      "size": 10485760,
+      "md5": "972b7a75a21581b1aa0907ca5445a976"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part010",
+      "size": 10485760,
+      "md5": "f55f0abb0ac2df24b2b3bf2f822a5535"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part011",
+      "size": 10485760,
+      "md5": "a95e7991bb3a342865e1f3e8333f9a78"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part012",
+      "size": 10485760,
+      "md5": "df78ad69e5ad44dca98860c7ad4dd69e"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part013",
+      "size": 10485760,
+      "md5": "e746c9fc035ba62620e23f638f48efc8"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part014",
+      "size": 10485760,
+      "md5": "6a4fb0304ca21eb3d597c304b1de87cb"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part015",
+      "size": 10485760,
+      "md5": "2797057cd92eba4189e7634fb375a706"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part016",
+      "size": 10485760,
+      "md5": "06f2ce87214eff25f1f52f718903edd4"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part017",
+      "size": 10485760,
+      "md5": "60014ce807f98d8f6a2f13aab561dca5"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part018",
+      "size": 10485760,
+      "md5": "196aa15ab0a754c5ca4dcaef104c556f"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part019",
+      "size": 10485760,
+      "md5": "fc96c07a9261adbd23a15cdd3b11b604"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part020",
+      "size": 10485760,
+      "md5": "a5fbd931f926985324700eb2fb8b7d95"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part021",
+      "size": 10485760,
+      "md5": "8ee17c6467e47e077f563a6c731d3976"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part022",
+      "size": 10485760,
+      "md5": "3fcb55d6540f1a0edb5d6ec17e6f0757"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part023",
+      "size": 10485760,
+      "md5": "c3a0a6968c859267a64d664684208e0d"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part024",
+      "size": 10485760,
+      "md5": "7133175bbc6c3c298dbc45cd073b3b68"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part025",
+      "size": 10485760,
+      "md5": "1f4ab083c3ac8dd2d782d87604873418"
+    },
+    {
+      "name": "rocky-balboa-usa.zip.part026",
+      "size": 5677094,
+      "md5": "8d6ca8bc0aec32a9ae4d912bafdebd72"
+    }
+  ]
+}
