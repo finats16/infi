@@ -1,0 +1,296 @@
+{
+  "name": "Ridge Racer (USA) (EnFrDeEsIt)",
+  "system": "psp",
+  "file": "ridge-racer-usa-enfrdeesit.zip",
+  "size": 596334702,
+  "md5": "08afe59e073f6e759a5d686a5539e9a3",
+  "uncompressedSize": 906362880,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "ddb13529f010f2411f7753850f42e46a"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "0ea102f482d77c748eb3ea4fbdced25a"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "39b8bcb2cd801b0041bfdc23ea365af0"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part003",
+      "size": 10485760,
+      "md5": "c63191bed787436ce2bd3ab48a39cea9"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part004",
+      "size": 10485760,
+      "md5": "b44ceebd779b22f82da463c05d76505d"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part005",
+      "size": 10485760,
+      "md5": "4fbeb3789c344a48e728fa1ab7e3ff8a"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part006",
+      "size": 10485760,
+      "md5": "323c91d68d7afa356627ff3e906d0d88"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part007",
+      "size": 10485760,
+      "md5": "c9de041a25eab0ff353ae38e1ccba0b5"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part008",
+      "size": 10485760,
+      "md5": "ca9f25e784cba4fc6b3ca8a814b08527"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part009",
+      "size": 10485760,
+      "md5": "b844f7ecd6751f50c13b07d4fc4de05f"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part010",
+      "size": 10485760,
+      "md5": "e8e1747cea36618a6992378245fb2df6"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part011",
+      "size": 10485760,
+      "md5": "c240c7e11f62afb19d73ffcfc88198f1"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part012",
+      "size": 10485760,
+      "md5": "f4aafbdbc8bc3bd9b636d0875b2b6e2c"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part013",
+      "size": 10485760,
+      "md5": "168941813543754d903d9c75257cf053"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part014",
+      "size": 10485760,
+      "md5": "43abc7256f129a623a97d804f89b457d"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part015",
+      "size": 10485760,
+      "md5": "92ec9941695e01b686b075cf03a4dc7b"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part016",
+      "size": 10485760,
+      "md5": "3f1297c31964fd35d672350637084bff"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part017",
+      "size": 10485760,
+      "md5": "51689fe0824c6ef91a01ace6cade579e"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part018",
+      "size": 10485760,
+      "md5": "7518a24475555e55f21dd867c02c2d06"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part019",
+      "size": 10485760,
+      "md5": "6258f6d09c683c6ac0f772f11597952f"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part020",
+      "size": 10485760,
+      "md5": "331f0bce3ab15ab4d2b5ed5987350c07"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part021",
+      "size": 10485760,
+      "md5": "4b699b8b767353719f0e4614cc306e73"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part022",
+      "size": 10485760,
+      "md5": "1d8af88c2143ddde6733717452f4d7c6"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part023",
+      "size": 10485760,
+      "md5": "c7ea5601776784f849d0fc0e081e593e"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part024",
+      "size": 10485760,
+      "md5": "1f4861df4c15c97f122bc44b5cb1af1b"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part025",
+      "size": 10485760,
+      "md5": "a0fa4f5693736db30a844173c3cba4b0"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part026",
+      "size": 10485760,
+      "md5": "af98dd497da1f8204983963e1ad48168"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part027",
+      "size": 10485760,
+      "md5": "8e5e446b318dc20c8f3e031a45990ac6"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part028",
+      "size": 10485760,
+      "md5": "ed173be2ef5181b0930a314505531084"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part029",
+      "size": 10485760,
+      "md5": "604cecf371aa10c8ee8e7c927cc6b327"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part030",
+      "size": 10485760,
+      "md5": "af68407fa7a49754debf8b8ad0fe06f9"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part031",
+      "size": 10485760,
+      "md5": "28216744db99ad48632ddcc6d91156ac"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part032",
+      "size": 10485760,
+      "md5": "3c69f49406476a8603024702875ab504"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part033",
+      "size": 10485760,
+      "md5": "b356745961f59dd1ac5cb5e01ec135b0"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part034",
+      "size": 10485760,
+      "md5": "12e46ce26fd9f8e7c8d4a15178630d51"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part035",
+      "size": 10485760,
+      "md5": "65b82fe7760cc1014b90f57b56afe6e3"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part036",
+      "size": 10485760,
+      "md5": "cedcdeb366c1f56ee7fcdf6914b2e498"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part037",
+      "size": 10485760,
+      "md5": "4dfa7de280c6b7981b73f22dce5a0a03"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part038",
+      "size": 10485760,
+      "md5": "07541ed9ed685a630b2953f264248f8a"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part039",
+      "size": 10485760,
+      "md5": "d310b91613a5f7c684660c8590eda35e"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part040",
+      "size": 10485760,
+      "md5": "0c8b2caefb0a35730c326e76e088e7c8"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part041",
+      "size": 10485760,
+      "md5": "77c449c5b03d278418ad62824bc358b6"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part042",
+      "size": 10485760,
+      "md5": "bcfbe80f8e09f3184f94010f836cb3df"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part043",
+      "size": 10485760,
+      "md5": "7e0d1ff6859d7d04c1ed46f6df5200d9"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part044",
+      "size": 10485760,
+      "md5": "995819bc092cc542ad706d35148050b1"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part045",
+      "size": 10485760,
+      "md5": "90350babf2386302d96fc14e422051dc"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part046",
+      "size": 10485760,
+      "md5": "d4507e93ab3f594022aae15350b3e508"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part047",
+      "size": 10485760,
+      "md5": "16e5b1b563c5b6b044a008eddb41df4c"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part048",
+      "size": 10485760,
+      "md5": "93b3ac57d77c1e342b61b8c0f6e7a5e3"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part049",
+      "size": 10485760,
+      "md5": "0f630aae1c3b848945288cf4808e4810"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part050",
+      "size": 10485760,
+      "md5": "e120a84a9b7cfb97191f32263cdc5eff"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part051",
+      "size": 10485760,
+      "md5": "176a41bbd4a6fad324e5a69a5cc45d8a"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part052",
+      "size": 10485760,
+      "md5": "c355d1a145d6eb9ff26889781ff6f8a7"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part053",
+      "size": 10485760,
+      "md5": "8b46bb393413f2be0a5e1ba3d35621c8"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part054",
+      "size": 10485760,
+      "md5": "85643cdc94abf727dc11052e1c000e6c"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part055",
+      "size": 10485760,
+      "md5": "75c29c57280a1f70e91fdf1a88af79ba"
+    },
+    {
+      "name": "ridge-racer-usa-enfrdeesit.zip.part056",
+      "size": 9132142,
+      "md5": "e90b91762a4c96f7fb3f075599986ebf"
+    }
+  ]
+}
