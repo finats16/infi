@@ -1,0 +1,361 @@
+{
+  "name": "Pursuit Force (USA)",
+  "system": "psp",
+  "file": "pursuit-force-usa.zip",
+  "size": 723641027,
+  "md5": "8a00bfc005847c126c41108961e7d6a9",
+  "uncompressedSize": 1465024512,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "pursuit-force-usa.zip.part000",
+      "size": 10485760,
+      "md5": "5a618d898d7e138023fb3a416584da49"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part001",
+      "size": 10485760,
+      "md5": "afaf05823a08c0cdc02859baffe51925"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part002",
+      "size": 10485760,
+      "md5": "11eac6148ecff425c144a9b1f40bee77"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part003",
+      "size": 10485760,
+      "md5": "5e7464d759ada4afab3224899e18420f"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part004",
+      "size": 10485760,
+      "md5": "f136e36ba6e64b23418d2cd262363d86"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part005",
+      "size": 10485760,
+      "md5": "ad1929f651f33fbafcb332d415522a8a"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part006",
+      "size": 10485760,
+      "md5": "ffedcf2ac617ecac9e4562c105854ea5"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part007",
+      "size": 10485760,
+      "md5": "f8c2c8d19913f4592812b51e5dea8442"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part008",
+      "size": 10485760,
+      "md5": "542e2e3a64d9e691249ea4e83b093844"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part009",
+      "size": 10485760,
+      "md5": "9572b9bc30b4d3fb30f88988b37010f7"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part010",
+      "size": 10485760,
+      "md5": "595e608a0bc625b77046ce987232f1d1"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part011",
+      "size": 10485760,
+      "md5": "d5bb007c68978fc6a1b5478dc21992dc"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part012",
+      "size": 10485760,
+      "md5": "8198d07912cc4b6e4ee5dd48323faa35"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part013",
+      "size": 10485760,
+      "md5": "8f4995c1fb549ce013741b72d570146b"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part014",
+      "size": 10485760,
+      "md5": "42d3edb9bc8766fe9c3ec089d3f3d804"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part015",
+      "size": 10485760,
+      "md5": "ed48b1c73171fafd66c1a3e8c262d053"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part016",
+      "size": 10485760,
+      "md5": "f0ae4a88140bc1838f8c6eff892ac5e3"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part017",
+      "size": 10485760,
+      "md5": "ba6fbd20c53e5abe08ae3313799afcc3"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part018",
+      "size": 10485760,
+      "md5": "266fc1a1ba7e4f1fbc7ec624da847c8e"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part019",
+      "size": 10485760,
+      "md5": "cad5d5081b697c459617afff09abea3d"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part020",
+      "size": 10485760,
+      "md5": "63bd1a70047eeb44035ee0c8a258c9e3"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part021",
+      "size": 10485760,
+      "md5": "5ab869e3000d2127f89d3c6cfd539879"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part022",
+      "size": 10485760,
+      "md5": "c07e415b0026929479a82946576bc585"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part023",
+      "size": 10485760,
+      "md5": "9466e259ef73f66fef58c6d3b8b8dbff"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part024",
+      "size": 10485760,
+      "md5": "efa387cad982f1f2e1411d75899330fa"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part025",
+      "size": 10485760,
+      "md5": "d11678ed35d533fa214e0fad4eee8669"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part026",
+      "size": 10485760,
+      "md5": "b0c83c6c56130af180ef7780679abfd1"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part027",
+      "size": 10485760,
+      "md5": "8a317efb3b7a900ea8c008a73ef229da"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part028",
+      "size": 10485760,
+      "md5": "1ae5392b1242bd70ad2c907eea5eaeec"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part029",
+      "size": 10485760,
+      "md5": "0674e0b15ffc1d8617bb710faaca7216"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part030",
+      "size": 10485760,
+      "md5": "8bf9eeb96d5dff7799a8dcb1cc72d6b4"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part031",
+      "size": 10485760,
+      "md5": "4b46b8d012aa6685be23eb3ec9c2470b"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part032",
+      "size": 10485760,
+      "md5": "5f1391c9b40d859e1c47832139565ef3"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part033",
+      "size": 10485760,
+      "md5": "008f653ff0eed7546148a6c2c0759480"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part034",
+      "size": 10485760,
+      "md5": "6f39a43bdff2059743ec385b0947f83f"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part035",
+      "size": 10485760,
+      "md5": "4abcb593fd1ed6e29c1b919b57ef97b6"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part036",
+      "size": 10485760,
+      "md5": "03169d0556c88a0798c062d5a9ec972e"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part037",
+      "size": 10485760,
+      "md5": "5153f0ab60dc80f190f9d163d3fd7e42"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part038",
+      "size": 10485760,
+      "md5": "55b4053df34dd294f4a5ee2c9328caba"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part039",
+      "size": 10485760,
+      "md5": "22d2e654f48bc57b21dbe47f54817b67"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part040",
+      "size": 10485760,
+      "md5": "cde2f430c0d52daa42575feba69a51c8"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part041",
+      "size": 10485760,
+      "md5": "e7c1f9bb49934c6311ab2eace079640d"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part042",
+      "size": 10485760,
+      "md5": "1b9efdd28c6d3542e530ac0d6c1132af"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part043",
+      "size": 10485760,
+      "md5": "9dd76c2d95c661b8ef4fa5eb67cee254"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part044",
+      "size": 10485760,
+      "md5": "f9440762a096623d3bbaed57290f314d"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part045",
+      "size": 10485760,
+      "md5": "b42d27a605bc6c9820263bdd17bd735d"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part046",
+      "size": 10485760,
+      "md5": "a4a8c206bd3360522aec376aa7f56b78"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part047",
+      "size": 10485760,
+      "md5": "5446c0cfd5fff75d9766d06496f1ab71"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part048",
+      "size": 10485760,
+      "md5": "406042657078737953444d9ace56b075"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part049",
+      "size": 10485760,
+      "md5": "f1b5aada5e55c7ea7e2876925a3df50e"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part050",
+      "size": 10485760,
+      "md5": "383a11acd4e34b1a23dee9d63d3621bd"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part051",
+      "size": 10485760,
+      "md5": "453639982ff46a4989c1d7ab468711ec"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part052",
+      "size": 10485760,
+      "md5": "fb2d43ce61b03ffb0ebed3c764e4cb12"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part053",
+      "size": 10485760,
+      "md5": "12b27c372f56371199715a4df8474bbe"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part054",
+      "size": 10485760,
+      "md5": "559b9fa68bbf1a8c12f04a48d20a6b77"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part055",
+      "size": 10485760,
+      "md5": "7ae98a256aca95b652649b14ba552e0a"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part056",
+      "size": 10485760,
+      "md5": "071823e0e0c1e7f101a94652a3534045"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part057",
+      "size": 10485760,
+      "md5": "0eaacbf9cf10e7f95f6eb799d5b72e90"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part058",
+      "size": 10485760,
+      "md5": "6abc0871cbe15b0fc79b78a3b5737f6b"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part059",
+      "size": 10485760,
+      "md5": "7c68f3fab208d74f924082701aca7a25"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part060",
+      "size": 10485760,
+      "md5": "5d80a4d4a3b1f85973b2fa2a8112a7c9"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part061",
+      "size": 10485760,
+      "md5": "e714cfaf43924edd4aa82aadb05e3b5c"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part062",
+      "size": 10485760,
+      "md5": "6948b2f99427acc15145e6871c98d6f5"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part063",
+      "size": 10485760,
+      "md5": "d7c176cfd795935b93c98b2a3ac38e59"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part064",
+      "size": 10485760,
+      "md5": "4ba4e6ea2b8244d3b76dd54492be800c"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part065",
+      "size": 10485760,
+      "md5": "754eabe6c392cbf44a98209b3b0a480e"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part066",
+      "size": 10485760,
+      "md5": "32d24fa126d5fc7c6c0870f6a1f93449"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part067",
+      "size": 10485760,
+      "md5": "c8f4befa1bdfd43e8f0e4640e35cb381"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part068",
+      "size": 10485760,
+      "md5": "1276da34ed9b912f60eeac9747474e94"
+    },
+    {
+      "name": "pursuit-force-usa.zip.part069",
+      "size": 123587,
+      "md5": "6d1b01d4c5dbdcf0e88fcefd75a20cf2"
+    }
+  ]
+}
