@@ -1,0 +1,476 @@
+{
+  "name": "Phantasy Star Portable 2 (USA)",
+  "system": "psp",
+  "file": "phantasy-star-portable-2-usa.zip",
+  "size": 967632388,
+  "md5": "6d6a2010be4573f469e1f9b07652809a",
+  "uncompressedSize": 1341882368,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part000",
+      "size": 10485760,
+      "md5": "2418f39fb763ff140f62e9cc9e3cb9b5"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part001",
+      "size": 10485760,
+      "md5": "af2f7d92863e442e258ae64fbdbb6bd8"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part002",
+      "size": 10485760,
+      "md5": "13eeb4ed84943456d7c1d3557c98b797"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part003",
+      "size": 10485760,
+      "md5": "264f8906cb753e03f1b5fb58bc00499c"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part004",
+      "size": 10485760,
+      "md5": "ee61a7bd960fd9093e1932a2b028dc5b"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part005",
+      "size": 10485760,
+      "md5": "388b7ae823c0b08e278b8664c9b70b36"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part006",
+      "size": 10485760,
+      "md5": "b98a500fa2ee291d5d4c3694f0ad3e44"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part007",
+      "size": 10485760,
+      "md5": "2e9a97d3f1ad91aa1457908945eed2b0"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part008",
+      "size": 10485760,
+      "md5": "475bd4bf703cc001ef434d37ae9d430e"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part009",
+      "size": 10485760,
+      "md5": "ad75b2dc20e66edf0b678dcacb586ac0"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part010",
+      "size": 10485760,
+      "md5": "7ed91444fc1e036d61c906ca3616801b"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part011",
+      "size": 10485760,
+      "md5": "1a7bb6f21eb2badc68be3bd4711af716"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part012",
+      "size": 10485760,
+      "md5": "f8ae78e75e1a0c25e7191360543a49f5"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part013",
+      "size": 10485760,
+      "md5": "9e318de62ad7464ced7000ba4123d148"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part014",
+      "size": 10485760,
+      "md5": "d4b6b683b0015df3f1fd3ae8b0b8f1f2"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part015",
+      "size": 10485760,
+      "md5": "312ec096f43f220cb0d2a9df9b473b68"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part016",
+      "size": 10485760,
+      "md5": "06d6e7501b99b85d6f8abc0d1f8a5b8f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part017",
+      "size": 10485760,
+      "md5": "eeecbc7f5cd890c5d4110eee70936b0a"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part018",
+      "size": 10485760,
+      "md5": "158946afae8f7762571a1474cc15e5ee"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part019",
+      "size": 10485760,
+      "md5": "5953fe117a8ae5b91679954cc2f7ea88"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part020",
+      "size": 10485760,
+      "md5": "5b11d0e7e12a692349b5d2d1ce358732"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part021",
+      "size": 10485760,
+      "md5": "7f2ff7b80b27adfca0dd4c0057a3c3a7"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part022",
+      "size": 10485760,
+      "md5": "3175415f3e98d5261d23eb606ca2feb9"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part023",
+      "size": 10485760,
+      "md5": "7e20e360d3096a09e7d8d63942cd5f4f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part024",
+      "size": 10485760,
+      "md5": "6791c94fe913c23c1771959f91e4df23"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part025",
+      "size": 10485760,
+      "md5": "05ef468e6240be2edc5d03ba0c0ccb8d"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part026",
+      "size": 10485760,
+      "md5": "52b1fb6c8961b810075f99d3bc8b7296"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part027",
+      "size": 10485760,
+      "md5": "1c7fb2362d0e9964107d3af9c00034a3"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part028",
+      "size": 10485760,
+      "md5": "bc193c96247ecd56ba12e83b7a08dbeb"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part029",
+      "size": 10485760,
+      "md5": "eae33cab3bdc2ef187a4d07a25604b6a"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part030",
+      "size": 10485760,
+      "md5": "12e3da62202724ad48d0f353b2ab4804"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part031",
+      "size": 10485760,
+      "md5": "499a8cd2ebb32f3385c5d74ba9d07cff"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part032",
+      "size": 10485760,
+      "md5": "d25f8939d5d5b83e70e462addbc68216"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part033",
+      "size": 10485760,
+      "md5": "4e7467c07aa6f6a89db22cc30ec67712"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part034",
+      "size": 10485760,
+      "md5": "8d1077a745f7d45c7f536ea097bd5add"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part035",
+      "size": 10485760,
+      "md5": "ab5920f50482985a8deec4c776b2de75"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part036",
+      "size": 10485760,
+      "md5": "30e0b193b7658d0fe2d0c0ef59b87fcc"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part037",
+      "size": 10485760,
+      "md5": "a299223e79c199fdc384f322532ddc13"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part038",
+      "size": 10485760,
+      "md5": "527de988e5161d7c87dcca05c8eee031"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part039",
+      "size": 10485760,
+      "md5": "8756a7d44ecb3544b181692d70947fd3"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part040",
+      "size": 10485760,
+      "md5": "7f611bd8ef13cc96a05f140d4b8874b8"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part041",
+      "size": 10485760,
+      "md5": "b3e937e9e3dfbbe6e44f50c4640eab9f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part042",
+      "size": 10485760,
+      "md5": "e780737301343cbfebf5aa5feddae04c"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part043",
+      "size": 10485760,
+      "md5": "41f3879d3ef63729e29b085713f8cd5b"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part044",
+      "size": 10485760,
+      "md5": "69c18836645b2262916e7c55c288f86f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part045",
+      "size": 10485760,
+      "md5": "b404262e41199bf6041481384c86cd26"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part046",
+      "size": 10485760,
+      "md5": "19b688cb8dd619984f7eb6e77eaf1bb3"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part047",
+      "size": 10485760,
+      "md5": "c8fb2550d89800963c1fe756f4dac062"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part048",
+      "size": 10485760,
+      "md5": "3e3d55f0711eaa8590ee9b90c73386f0"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part049",
+      "size": 10485760,
+      "md5": "998189e587699a705faf171f7f0da035"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part050",
+      "size": 10485760,
+      "md5": "2ab50979d3cac6dd2af5e31378bbca44"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part051",
+      "size": 10485760,
+      "md5": "8bf14e842e652d4eeb8cc94b6c50a9e5"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part052",
+      "size": 10485760,
+      "md5": "54826c31cf9cc2c6757d0a7f128a2829"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part053",
+      "size": 10485760,
+      "md5": "5271174f43fbf233f5b5ff8746576c05"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part054",
+      "size": 10485760,
+      "md5": "b928edeb2e47c014a5a6d67930ef5f2d"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part055",
+      "size": 10485760,
+      "md5": "9cb7e57fe4bfb8d23027ee89778cec1f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part056",
+      "size": 10485760,
+      "md5": "842cd6b3126772ce4761dd6aa6d13409"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part057",
+      "size": 10485760,
+      "md5": "61958c7be2e3f9f4b148492ae9fe26c4"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part058",
+      "size": 10485760,
+      "md5": "3e27ffa4c0ab0f197f156a371155f559"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part059",
+      "size": 10485760,
+      "md5": "b990a3d5b8d20d451429d444a308a57f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part060",
+      "size": 10485760,
+      "md5": "42be9a8d1ac46f814c56060efa92ada0"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part061",
+      "size": 10485760,
+      "md5": "807b763326d23deede4417ff8efaf10d"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part062",
+      "size": 10485760,
+      "md5": "68f2a2c4a90681502cf47489cedc44d3"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part063",
+      "size": 10485760,
+      "md5": "c2a74306a26202a1bfe97589e9f94d50"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part064",
+      "size": 10485760,
+      "md5": "db01796f36249793af30149afb3c12e2"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part065",
+      "size": 10485760,
+      "md5": "e921e067c57f1e9aec406de38a9085ab"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part066",
+      "size": 10485760,
+      "md5": "2a34c6bc3fcc4d89e5325607f67feb27"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part067",
+      "size": 10485760,
+      "md5": "d8ced1e399ced894d17a07719390f3e7"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part068",
+      "size": 10485760,
+      "md5": "d503be72caf8c1bcc426460f8476a551"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part069",
+      "size": 10485760,
+      "md5": "42748e439f48874e05f8d2e1664770a4"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part070",
+      "size": 10485760,
+      "md5": "b38ed075e4d3782eb3dd509d0bf13ee0"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part071",
+      "size": 10485760,
+      "md5": "004ea78a219e2ef922c39a3b0ffea947"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part072",
+      "size": 10485760,
+      "md5": "3f267765dc7141235b4f1a679615ad1f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part073",
+      "size": 10485760,
+      "md5": "03905911c8bb34083fe1950add99fbf8"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part074",
+      "size": 10485760,
+      "md5": "deafd7fe21ef5b4cb69d4fffa95a36f3"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part075",
+      "size": 10485760,
+      "md5": "0d1e040734a944a000900de533196822"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part076",
+      "size": 10485760,
+      "md5": "3ebc5b66b94783df82071b23649b44ef"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part077",
+      "size": 10485760,
+      "md5": "7e9610d390b03d9f3fb3c7deb608ce6f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part078",
+      "size": 10485760,
+      "md5": "58d72e2659f049263f6ca7d4695375c0"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part079",
+      "size": 10485760,
+      "md5": "b873a80b2651787875258cc277ce25a5"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part080",
+      "size": 10485760,
+      "md5": "2a373390930add9f6cf129cbe6d1d69d"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part081",
+      "size": 10485760,
+      "md5": "578f7bfdb4b21d55500b9a2e786d7338"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part082",
+      "size": 10485760,
+      "md5": "bf94fc70bfc30f692150377ea3991951"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part083",
+      "size": 10485760,
+      "md5": "8692f34ec84983b65615ea6b49b5c734"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part084",
+      "size": 10485760,
+      "md5": "136aa181f2293420176c64917ce8a335"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part085",
+      "size": 10485760,
+      "md5": "f53e940aac62fc0b2f06fd0c38c7d2be"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part086",
+      "size": 10485760,
+      "md5": "1f34f8c11cc3c4f4ed65ed9b6d47e08f"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part087",
+      "size": 10485760,
+      "md5": "3b3d242ccd391abf02cb16125aaa52b6"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part088",
+      "size": 10485760,
+      "md5": "4517c32d286cdf44d45406cfbdd7d9b6"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part089",
+      "size": 10485760,
+      "md5": "41d6f309474d5b7275cbba121af8b134"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part090",
+      "size": 10485760,
+      "md5": "d5a06b2203cdecdae480a5d5585b55d6"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part091",
+      "size": 10485760,
+      "md5": "1eae460503dff3c516335dc655791beb"
+    },
+    {
+      "name": "phantasy-star-portable-2-usa.zip.part092",
+      "size": 2942468,
+      "md5": "e0e58a097cad4b76a57e4c0ba43d9f83"
+    }
+  ]
+}
