@@ -1,0 +1,576 @@
+{
+  "name": "Tactics Ogre - Let Us Cling Together (USA)",
+  "system": "psp",
+  "file": "tactics-ogre-let-us-cling-together-usa.zip",
+  "size": 1175149222,
+  "md5": "9f4684d69ee960e817abe965961b7b3a",
+  "uncompressedSize": 1614610432,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part000",
+      "size": 10485760,
+      "md5": "90091a85d30337c1959bb86940cc74e7"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part001",
+      "size": 10485760,
+      "md5": "8585c88a1d43066fba8fb84b000d971b"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part002",
+      "size": 10485760,
+      "md5": "ab3eaa3a92bcf04c02ff61f69c03c800"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part003",
+      "size": 10485760,
+      "md5": "93eec5b6c49fe17df197de46e1d4110c"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part004",
+      "size": 10485760,
+      "md5": "ebb69e33457202e8e825203da9280e1e"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part005",
+      "size": 10485760,
+      "md5": "4a3cfb97d21da34026b6ea64dcd6a324"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part006",
+      "size": 10485760,
+      "md5": "b212bf2cb633663feac8722ab8da5d5f"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part007",
+      "size": 10485760,
+      "md5": "949c67f5277d719c9711521f303b01d6"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part008",
+      "size": 10485760,
+      "md5": "9042c5b4753a131c4f965f79e123f1e4"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part009",
+      "size": 10485760,
+      "md5": "025bc6bb1f8504ff63326813bb7f22b7"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part010",
+      "size": 10485760,
+      "md5": "e93ef9e9053cb536298e49dcbca4f3bc"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part011",
+      "size": 10485760,
+      "md5": "86c738d07c82873c463dac9e5860649b"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part012",
+      "size": 10485760,
+      "md5": "8b22824df9282c68a12fb868a47d09b3"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part013",
+      "size": 10485760,
+      "md5": "7baf6e74f5556e89eea38e16ce0ddb46"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part014",
+      "size": 10485760,
+      "md5": "3146f48a2788ade0abaad3ede2ef37e9"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part015",
+      "size": 10485760,
+      "md5": "4bc8987a5e708f1d47d0596e4b315ca1"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part016",
+      "size": 10485760,
+      "md5": "b05e157606aa7c195fffd0334182e7d2"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part017",
+      "size": 10485760,
+      "md5": "f50b66fe3f2dc9aeec4ff6da4759758b"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part018",
+      "size": 10485760,
+      "md5": "64ff45b8da597fcaaa3c7f95fc957ba5"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part019",
+      "size": 10485760,
+      "md5": "100e01bc755b171c5e092383091e0ab9"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part020",
+      "size": 10485760,
+      "md5": "53ee7d1fd227fe1ca7ddeccc8967c489"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part021",
+      "size": 10485760,
+      "md5": "7561e67cc03dd5b5e4a5b827c35bbb0d"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part022",
+      "size": 10485760,
+      "md5": "853f1eec6e00e63c87348a2f56f145e0"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part023",
+      "size": 10485760,
+      "md5": "7ec8fb8bca8195ca3e2bfd85822306ad"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part024",
+      "size": 10485760,
+      "md5": "2dd957e888632bd2bf632ee325c1c571"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part025",
+      "size": 10485760,
+      "md5": "0b66cbf0a63ba806bbe4330a5384e92d"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part026",
+      "size": 10485760,
+      "md5": "beeafb26e160dc1c2d4379773b44348f"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part027",
+      "size": 10485760,
+      "md5": "a99c34f524d4e3bd432199f3a31c3be1"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part028",
+      "size": 10485760,
+      "md5": "6a8c7ff2ee7cac173a499443fbeb1a7b"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part029",
+      "size": 10485760,
+      "md5": "f4d0bcfcbd303c467c0cbc95c1bcf819"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part030",
+      "size": 10485760,
+      "md5": "d8dac9bd8d9bd14e3c51cd852d99587b"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part031",
+      "size": 10485760,
+      "md5": "f72dbba156ff86a117d6a6b56eb8ac95"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part032",
+      "size": 10485760,
+      "md5": "049b57c7a92c7039f70ea720b11db4ae"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part033",
+      "size": 10485760,
+      "md5": "25955af302155714a2ff7c70fd7c0c67"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part034",
+      "size": 10485760,
+      "md5": "d4d24a2c41def1df957c3340abf13e29"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part035",
+      "size": 10485760,
+      "md5": "7478dc56085426f87690da47d779ef2d"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part036",
+      "size": 10485760,
+      "md5": "d73e741b7858cbe22335f12c39d29358"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part037",
+      "size": 10485760,
+      "md5": "229a66f3efbeef4c6291acde1c75f7dd"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part038",
+      "size": 10485760,
+      "md5": "4f61819f7c94ccfdd1c983b453c84aeb"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part039",
+      "size": 10485760,
+      "md5": "78e385ec9a54cc2a34104b0e5c20e385"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part040",
+      "size": 10485760,
+      "md5": "9a8c1b2aa1c011c8f60ec7ae67480e13"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part041",
+      "size": 10485760,
+      "md5": "1609df9d48201379832da9cbb7504792"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part042",
+      "size": 10485760,
+      "md5": "127845c8c4469a8219917de24725c236"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part043",
+      "size": 10485760,
+      "md5": "d55d0035fa2dc2cb454c499c54596cf9"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part044",
+      "size": 10485760,
+      "md5": "e181ba7d6a38101950b96ceb977d4c6f"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part045",
+      "size": 10485760,
+      "md5": "7ba1c215dfecb7f7328cb73a0267ac48"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part046",
+      "size": 10485760,
+      "md5": "87ff8e8b435054eb40628341a62769ef"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part047",
+      "size": 10485760,
+      "md5": "d2de06a329e9caf669cec14c4bd566a6"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part048",
+      "size": 10485760,
+      "md5": "3c1975022068c78b1aab484992850264"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part049",
+      "size": 10485760,
+      "md5": "88fbacf1348ed283ae5a4e1c7e16a916"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part050",
+      "size": 10485760,
+      "md5": "52899476827b9173a4736f0890510b20"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part051",
+      "size": 10485760,
+      "md5": "adc5480b4d72aa030bb903169ee39f65"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part052",
+      "size": 10485760,
+      "md5": "7d2cbd596aa5dd2aee246a59a7654e79"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part053",
+      "size": 10485760,
+      "md5": "19596b1fda281993ddbffcb692354d78"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part054",
+      "size": 10485760,
+      "md5": "eeaa7fb69d0ae2932b7d6e38e9dfafa4"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part055",
+      "size": 10485760,
+      "md5": "5d29474f185d1e7bba88485c4daac114"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part056",
+      "size": 10485760,
+      "md5": "3f98e1eb2291a73cb9c34facd3729970"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part057",
+      "size": 10485760,
+      "md5": "c53f11c33583b1605d42002295da3018"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part058",
+      "size": 10485760,
+      "md5": "ec9cb05c57ca747ade69d4d0acf6c8aa"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part059",
+      "size": 10485760,
+      "md5": "88d3e99d90250dc5fdf81e04aa91c31c"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part060",
+      "size": 10485760,
+      "md5": "838a20eedd7775c2a6be521882abb0ac"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part061",
+      "size": 10485760,
+      "md5": "36d9f4c287ca94aea58efe6909e41dbe"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part062",
+      "size": 10485760,
+      "md5": "2f78cd75f8e13345e997a085ba5c1025"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part063",
+      "size": 10485760,
+      "md5": "a0c0bf73aaf3ce8b5a8636331ea1f516"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part064",
+      "size": 10485760,
+      "md5": "7f240de2ceb1eeb08b7439f127fd0097"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part065",
+      "size": 10485760,
+      "md5": "b9ce51a000e5b799776c32ab54e4e85d"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part066",
+      "size": 10485760,
+      "md5": "fe100fff05c6504b06f9d22210120bdb"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part067",
+      "size": 10485760,
+      "md5": "b825158c3c10b6bc8159c47370ef6109"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part068",
+      "size": 10485760,
+      "md5": "5eac53ae19cc886f416566e0751e492e"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part069",
+      "size": 10485760,
+      "md5": "af3a098aa11d63a2ba234e506eab97eb"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part070",
+      "size": 10485760,
+      "md5": "f576c3553ef5bfe4f358294a7a0c9099"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part071",
+      "size": 10485760,
+      "md5": "12418595c768f94f02c03272ac17fafd"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part072",
+      "size": 10485760,
+      "md5": "399e56f3b6d52080e80f35b22aaed7af"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part073",
+      "size": 10485760,
+      "md5": "2ba5509721deb6e7dcf4f51674f5e12d"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part074",
+      "size": 10485760,
+      "md5": "cc60942f466be7dff18783f7e0df6dac"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part075",
+      "size": 10485760,
+      "md5": "fc62f1baaeba69038d7193bdc61cc855"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part076",
+      "size": 10485760,
+      "md5": "aa4de6ed8ae8f55791ddc147064ee1e6"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part077",
+      "size": 10485760,
+      "md5": "67f3259862554bcd80298503b74ef061"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part078",
+      "size": 10485760,
+      "md5": "b3615c162b33862e619bb21d1239c4d2"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part079",
+      "size": 10485760,
+      "md5": "829a044715e2776b46de8ee32cee65e6"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part080",
+      "size": 10485760,
+      "md5": "bdb0a18c241e904bde06c7d1240fa22e"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part081",
+      "size": 10485760,
+      "md5": "23477ce21ad9346185af3a58e9696275"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part082",
+      "size": 10485760,
+      "md5": "20fac2c61588309c788f4fc7978e4322"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part083",
+      "size": 10485760,
+      "md5": "1d669cae2a3b2d4f95d498355dbf1f1a"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part084",
+      "size": 10485760,
+      "md5": "3ca0e7c9725413f5bc62a67d7a680b22"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part085",
+      "size": 10485760,
+      "md5": "0a58c21a9874922a12b656aab5d924f1"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part086",
+      "size": 10485760,
+      "md5": "b18971e0fb643853f97a0d1cbd6a7d26"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part087",
+      "size": 10485760,
+      "md5": "a70bbd1fa4751c994781586d8412b501"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part088",
+      "size": 10485760,
+      "md5": "c671b8918cb0a4e0387a4233c28d622f"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part089",
+      "size": 10485760,
+      "md5": "77beae0852462d41da1b58382b1e44f1"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part090",
+      "size": 10485760,
+      "md5": "6937e631682c03418768fc85d2c776e9"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part091",
+      "size": 10485760,
+      "md5": "6ac413b6f69bd895d78128471d24fead"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part092",
+      "size": 10485760,
+      "md5": "5680d5ae9ec39d59a475e02ea66729f1"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part093",
+      "size": 10485760,
+      "md5": "691afa01af7ef39a7f2b884de5c0c81b"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part094",
+      "size": 10485760,
+      "md5": "f20677f2742d56642829be4e17ed6069"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part095",
+      "size": 10485760,
+      "md5": "400593e2fde916c4c7fbb9c7cab02be1"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part096",
+      "size": 10485760,
+      "md5": "35cd76c1aa0ee6f45aba1b0a33c74f8d"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part097",
+      "size": 10485760,
+      "md5": "85d83ec6ab82463cbc28f23a341a7eb5"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part098",
+      "size": 10485760,
+      "md5": "332758b2b69d33a1394e22f834a4d814"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part099",
+      "size": 10485760,
+      "md5": "c1442390991756c73760a7bcb5caaf2c"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part100",
+      "size": 10485760,
+      "md5": "beb0e9648459e0ca2940d456b1ad8b09"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part101",
+      "size": 10485760,
+      "md5": "3bcb9df21b4e758169b1baf2d94b1784"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part102",
+      "size": 10485760,
+      "md5": "71ddc7699ccc1c098b763837d395a77b"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part103",
+      "size": 10485760,
+      "md5": "ed4776b7f5d2a53552ab08bb75fa848b"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part104",
+      "size": 10485760,
+      "md5": "f5b7ddfc1746e3198b6e31dbfba66448"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part105",
+      "size": 10485760,
+      "md5": "94c6607ae2222dbf3c6f4748d7b90c4d"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part106",
+      "size": 10485760,
+      "md5": "63e720b131cc63cdf0f5f0b77c788c99"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part107",
+      "size": 10485760,
+      "md5": "a991d3c316a35b169c0d16172954a3f7"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part108",
+      "size": 10485760,
+      "md5": "d89664062a851ff71a530e7701bb9e14"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part109",
+      "size": 10485760,
+      "md5": "b70cd9782475017b30ab4c22755351de"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part110",
+      "size": 10485760,
+      "md5": "84af73c2070a6027318fc6b10be313b2"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part111",
+      "size": 10485760,
+      "md5": "144934ac0106d81dd60e76e460487f44"
+    },
+    {
+      "name": "tactics-ogre-let-us-cling-together-usa.zip.part112",
+      "size": 744102,
+      "md5": "22c9bc5f18d0bdcfb004c95f836f2295"
+    }
+  ]
+}
