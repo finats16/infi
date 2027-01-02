@@ -1,0 +1,601 @@
+{
+  "name": "Secret Agent Clank (USA) (EnFrDeEsIt)_2",
+  "system": "psp",
+  "file": "secret-agent-clank-usa-enfrdeesit-2.zip",
+  "size": 1228020885,
+  "md5": "5e3a45effb3380b718cc490c4b6ffe42",
+  "uncompressedSize": 1516077056,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part000",
+      "size": 10485760,
+      "md5": "aca7403eb1e798a746dd05cd66068fdb"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part001",
+      "size": 10485760,
+      "md5": "bd34ab654889602f1f3f684e4d2ef99f"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part002",
+      "size": 10485760,
+      "md5": "1734158c2b1b05924e94a0c41431267a"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part003",
+      "size": 10485760,
+      "md5": "64888c2fd55d7eeed66f702571f30413"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part004",
+      "size": 10485760,
+      "md5": "e7bd5e1ba7b1869492060b4764532137"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part005",
+      "size": 10485760,
+      "md5": "d6a01e5f30dbc8bb15132e88121dfd65"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part006",
+      "size": 10485760,
+      "md5": "b0d28b7066553220565c4a7a11fff806"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part007",
+      "size": 10485760,
+      "md5": "8995788d591b8df0ca457b71f555bd60"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part008",
+      "size": 10485760,
+      "md5": "cacc696fc35e36fa357fb2b98028c88a"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part009",
+      "size": 10485760,
+      "md5": "6900b8a6912f7ee77c6cd73f885bc54a"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part010",
+      "size": 10485760,
+      "md5": "bbe1d1c623c8590437f14fdc5fdfb3b3"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part011",
+      "size": 10485760,
+      "md5": "6a8133e882a674ac1370a7939c34d207"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part012",
+      "size": 10485760,
+      "md5": "f800960d6db2d04e4743f0d039c92453"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part013",
+      "size": 10485760,
+      "md5": "c2a486294333ae15ee05899ed6ceec7a"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part014",
+      "size": 10485760,
+      "md5": "d030d1a048dbe54c31022904e2eaa62d"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part015",
+      "size": 10485760,
+      "md5": "af4e2e2201779c222b12458eeae6a1a2"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part016",
+      "size": 10485760,
+      "md5": "b31e4d266139850550c2a30269c747b1"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part017",
+      "size": 10485760,
+      "md5": "d87b79e3e7256220eec6ad6bee1711f5"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part018",
+      "size": 10485760,
+      "md5": "45e512065cb32ce8e7a24c590e3869a3"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part019",
+      "size": 10485760,
+      "md5": "e00ed95e839e5b772db76e54ad56d481"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part020",
+      "size": 10485760,
+      "md5": "a3a9e1fd6c44f9ce682c771912d44c62"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part021",
+      "size": 10485760,
+      "md5": "fef3592ebd47ab5fe175411dfdcbc136"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part022",
+      "size": 10485760,
+      "md5": "76faafe7ead0af20f91a8c8ee82c279c"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part023",
+      "size": 10485760,
+      "md5": "99646e3a9dcdb93b7a1249410104f1be"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part024",
+      "size": 10485760,
+      "md5": "dcf68eb1f8deb34916eb4f5ec63a57b2"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part025",
+      "size": 10485760,
+      "md5": "b4ae920a4472dfb10d2e77239d8025c8"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part026",
+      "size": 10485760,
+      "md5": "4fc8b3108295fa237bbf6b91736754ad"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part027",
+      "size": 10485760,
+      "md5": "03416440f7365bb09e42bed41fd05687"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part028",
+      "size": 10485760,
+      "md5": "420baeb856f482db1e043b16a775062f"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part029",
+      "size": 10485760,
+      "md5": "92be223f2191ae5c8e44846452140fc6"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part030",
+      "size": 10485760,
+      "md5": "7b6dad9a11ad9f0f526d74bcff51ce90"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part031",
+      "size": 10485760,
+      "md5": "3fb5db27e7b794dfcb92be17c453d4a5"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part032",
+      "size": 10485760,
+      "md5": "42792b36ad70fecaf3af72d34b61d787"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part033",
+      "size": 10485760,
+      "md5": "f1487089af9e63bd14654d63c4e21c92"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part034",
+      "size": 10485760,
+      "md5": "6c9819a58200acbc1aa18ba7ede28145"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part035",
+      "size": 10485760,
+      "md5": "042dab5afa36c82d120c332bc8bda075"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part036",
+      "size": 10485760,
+      "md5": "8743ba4d9f6f0735e01d462f1a766c5c"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part037",
+      "size": 10485760,
+      "md5": "676939c298da3ab2a42bebdd1a100a31"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part038",
+      "size": 10485760,
+      "md5": "3472798ba30a248b2da43abfd4f77937"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part039",
+      "size": 10485760,
+      "md5": "9b240b5373cfcf6a16a17f4afcc90402"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part040",
+      "size": 10485760,
+      "md5": "7137427b5b81883b585dcb8dd2f58e96"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part041",
+      "size": 10485760,
+      "md5": "8be7ecb428f6eed95b9801f1b56b57f1"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part042",
+      "size": 10485760,
+      "md5": "e54a61f230f523165be61b14fa3288e3"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part043",
+      "size": 10485760,
+      "md5": "49f96a6a0dc30e91c37fd5772871f3b0"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part044",
+      "size": 10485760,
+      "md5": "e0bce91e0c6803e0647d0a1f2f36631c"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part045",
+      "size": 10485760,
+      "md5": "bda5c0d622471746668efff315ab4977"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part046",
+      "size": 10485760,
+      "md5": "231cb3eedbcd19f231c06d31ee9e6c14"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part047",
+      "size": 10485760,
+      "md5": "acb9507ebade8832daa9b5581943eae0"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part048",
+      "size": 10485760,
+      "md5": "c24763940a0ba7bd86b32a720aeb65f6"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part049",
+      "size": 10485760,
+      "md5": "11d967b8f1b03d2d4681dacf35814340"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part050",
+      "size": 10485760,
+      "md5": "b11497c71086c016320c1a50cc3a0227"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part051",
+      "size": 10485760,
+      "md5": "8f987d921214e24c600c8d6a2186c2d6"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part052",
+      "size": 10485760,
+      "md5": "39c19c02d98feefd41db2f3e0354db8d"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part053",
+      "size": 10485760,
+      "md5": "47b21984c94a0e1d44285fd6e0e2d0de"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part054",
+      "size": 10485760,
+      "md5": "1ed0c7e5e7fd05da5aa8e47cd3bb34bb"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part055",
+      "size": 10485760,
+      "md5": "3c9d9159a4b306c2d737de08e7f9a309"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part056",
+      "size": 10485760,
+      "md5": "026c38a45db52d09832a6fc51cf9c245"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part057",
+      "size": 10485760,
+      "md5": "5712cf42078175563edf45cdfcf0879a"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part058",
+      "size": 10485760,
+      "md5": "29d37c533fa2540e73808afff7e7786d"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part059",
+      "size": 10485760,
+      "md5": "e938b911c0eab207c1d970de58bfa2c4"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part060",
+      "size": 10485760,
+      "md5": "8cbe6eab6fb387c0a01de01c8b85286d"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part061",
+      "size": 10485760,
+      "md5": "fbcddfe0a7fc8ea06751a0ed34c56c58"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part062",
+      "size": 10485760,
+      "md5": "f320e607f8ce21f0008c9d4b7e9d9a3c"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part063",
+      "size": 10485760,
+      "md5": "2d8b8b697f1a711ed9fe6e4a71b4892c"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part064",
+      "size": 10485760,
+      "md5": "c2f7a51f1860290b339ec5359d4029ce"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part065",
+      "size": 10485760,
+      "md5": "83857a9fcb36068a8df36d7732d94066"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part066",
+      "size": 10485760,
+      "md5": "e92b651ca35558ad3cfff1130406b58e"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part067",
+      "size": 10485760,
+      "md5": "e2e3af88c90fc198253d3e6f72dce021"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part068",
+      "size": 10485760,
+      "md5": "b3f1416de27532049b509a3013e48993"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part069",
+      "size": 10485760,
+      "md5": "8a1e37285fd08dd0e2388849852319d2"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part070",
+      "size": 10485760,
+      "md5": "4fd8974126baafa3dcd31c4ef63acdb7"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part071",
+      "size": 10485760,
+      "md5": "17b772371f24824468010d477efa3cba"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part072",
+      "size": 10485760,
+      "md5": "fc02bddf23a01a5072b19de2088542b8"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part073",
+      "size": 10485760,
+      "md5": "df150cafded268e91c0e6516c340440e"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part074",
+      "size": 10485760,
+      "md5": "bd3b4d8a29fab8f10da533d7a00e1b4a"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part075",
+      "size": 10485760,
+      "md5": "412ae1e54181861c9476f10a6bb72180"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part076",
+      "size": 10485760,
+      "md5": "9ec7a7fb3f0d1353330e2a420513383a"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part077",
+      "size": 10485760,
+      "md5": "babeb7c61d35e8fd0280d898ef268262"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part078",
+      "size": 10485760,
+      "md5": "40ac4ef4111c6cad82269c897253cf07"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part079",
+      "size": 10485760,
+      "md5": "1f2c2617c3775b4b2229ecb1c0b1bf90"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part080",
+      "size": 10485760,
+      "md5": "2b9d5ca2332d8955d19ebe4c84a9d74f"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part081",
+      "size": 10485760,
+      "md5": "e00ebb02a0834d15f08f05c814b18b88"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part082",
+      "size": 10485760,
+      "md5": "a10560fd5f1bfc91638daa82a23072c6"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part083",
+      "size": 10485760,
+      "md5": "3968635e309452f907cd49cc652ff836"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part084",
+      "size": 10485760,
+      "md5": "944cb7b3deb42a5873eba8e509c36016"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part085",
+      "size": 10485760,
+      "md5": "7e49ca6e135d91726a97a74d0206cdd5"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part086",
+      "size": 10485760,
+      "md5": "cb5e4f850ce22acd27a6982dc050c8dc"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part087",
+      "size": 10485760,
+      "md5": "f47310e06a35277c46e698e92187e7a3"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part088",
+      "size": 10485760,
+      "md5": "7850e3e30f601c06b354288252d581ac"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part089",
+      "size": 10485760,
+      "md5": "25d68add30048c7312101bd5c1fa70cf"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part090",
+      "size": 10485760,
+      "md5": "3a3640ba771d90771d5cc1fe03d16b21"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part091",
+      "size": 10485760,
+      "md5": "33c088b64a330d71cadd851017aea48e"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part092",
+      "size": 10485760,
+      "md5": "97dbaf5f5937acae6303975d8d4021a9"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part093",
+      "size": 10485760,
+      "md5": "c8fc1c2a4c078998da3a5e46565f32c6"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part094",
+      "size": 10485760,
+      "md5": "5a7ad8bcbcf4d7a636d6ace518ad1b9d"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part095",
+      "size": 10485760,
+      "md5": "7cbde893c1de7e4eb3ff0a7a0d8e60d4"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part096",
+      "size": 10485760,
+      "md5": "96313259451de6f6c13714d11512cd94"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part097",
+      "size": 10485760,
+      "md5": "88171dccf5d391633a73374a49e6f33e"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part098",
+      "size": 10485760,
+      "md5": "e06f0f6564819c62156b45d5db00ca5b"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part099",
+      "size": 10485760,
+      "md5": "200020ead6581dce042ff7def76ac3b0"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part100",
+      "size": 10485760,
+      "md5": "d7a978afa97ee6b047ffe355e8f7360f"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part101",
+      "size": 10485760,
+      "md5": "aa5565c4099fd71d7176655de341e187"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part102",
+      "size": 10485760,
+      "md5": "ff953b07aff05908b6119fc587db3564"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part103",
+      "size": 10485760,
+      "md5": "061faeeeb0ff32683847514a07f73d90"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part104",
+      "size": 10485760,
+      "md5": "88e1ec36a77bba56efe72882adbcba9a"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part105",
+      "size": 10485760,
+      "md5": "f5452d93adb237722e84c16429d4ca02"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part106",
+      "size": 10485760,
+      "md5": "574119d3d2cfb86d42f6903411d169eb"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part107",
+      "size": 10485760,
+      "md5": "39e4dcb00ebd659c3d92f9d1f0fe0571"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part108",
+      "size": 10485760,
+      "md5": "544147675dc5d05efd8a436eddb5cb80"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part109",
+      "size": 10485760,
+      "md5": "8e2b6299022ee10e184fba52c7bc47bd"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part110",
+      "size": 10485760,
+      "md5": "4c81536c07d79f8407880796a873a8a8"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part111",
+      "size": 10485760,
+      "md5": "90167ed8693c431fca3cc73b316967da"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part112",
+      "size": 10485760,
+      "md5": "01cbc1e6e5935afa77a6248669c5a485"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part113",
+      "size": 10485760,
+      "md5": "dee177afb87dd877594e0a088e813b0b"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part114",
+      "size": 10485760,
+      "md5": "94b53f89050348a19c69d4d37b721c9c"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part115",
+      "size": 10485760,
+      "md5": "380172139963821ba24c089c3af6628d"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part116",
+      "size": 10485760,
+      "md5": "e3c2f95d5dd0c80803882df7de314616"
+    },
+    {
+      "name": "secret-agent-clank-usa-enfrdeesit-2.zip.part117",
+      "size": 1186965,
+      "md5": "49f5d655d568a72180e5ac1d716ba181"
+    }
+  ]
+}
