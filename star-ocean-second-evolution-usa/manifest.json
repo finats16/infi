@@ -1,0 +1,546 @@
+{
+  "name": "Star Ocean - Second Evolution (USA)",
+  "system": "psp",
+  "file": "star-ocean-second-evolution-usa.zip",
+  "size": 1113787629,
+  "md5": "59ff23ea01ff2a9f06c30c2ba3605521",
+  "uncompressedSize": 1439825920,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part000",
+      "size": 10485760,
+      "md5": "475300c788bacb136b75faa04c286f75"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part001",
+      "size": 10485760,
+      "md5": "41a0d7f092ecede6d11a4d8abf9a829d"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part002",
+      "size": 10485760,
+      "md5": "5402a379332a16d8a2c55a91619eeb7d"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part003",
+      "size": 10485760,
+      "md5": "d8c9e3058f4b9657a05818256bf356a5"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part004",
+      "size": 10485760,
+      "md5": "c25961c145e8619afc0c04de4b7649ac"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part005",
+      "size": 10485760,
+      "md5": "e06c7a3801c4396612ebecc8a7efdadc"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part006",
+      "size": 10485760,
+      "md5": "ad95bbcfcd782f277d62436da872f53a"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part007",
+      "size": 10485760,
+      "md5": "ecbce3786348a64b9a6f2acb4a3aa290"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part008",
+      "size": 10485760,
+      "md5": "978d1d7ac2d93fa183d1915285d9f3d0"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part009",
+      "size": 10485760,
+      "md5": "66d0cb5ccbbc58eb26c9c0be64069b8a"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part010",
+      "size": 10485760,
+      "md5": "3801c4e9da0f5f781df31517efbb49f5"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part011",
+      "size": 10485760,
+      "md5": "f0b7ce8b54d1baed3e39a6c0e7e9d67a"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part012",
+      "size": 10485760,
+      "md5": "81096222f11860e8bc72332f626ebae1"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part013",
+      "size": 10485760,
+      "md5": "40b3bbcfc4f4c161c59c32b16f2402ad"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part014",
+      "size": 10485760,
+      "md5": "8f757141ec5e11abd24ee367268b168f"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part015",
+      "size": 10485760,
+      "md5": "6aaa19001c6a0e632d2a6fcc7e8a8105"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part016",
+      "size": 10485760,
+      "md5": "0a8151b7b68f7b0e695c46ce01c235b0"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part017",
+      "size": 10485760,
+      "md5": "e944c82295fbc1884f8e9eb7e2e03854"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part018",
+      "size": 10485760,
+      "md5": "f4389a56adfbe2f771a344bc5e0e58e7"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part019",
+      "size": 10485760,
+      "md5": "d2c83d3d628b9e66903feadff3d64fba"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part020",
+      "size": 10485760,
+      "md5": "d21ac91d676f9dccda53fd3f4566e779"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part021",
+      "size": 10485760,
+      "md5": "57bbdff2003b1b87ee4961c177b94580"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part022",
+      "size": 10485760,
+      "md5": "db93eae4b664f00fc46d2114a7f72ecd"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part023",
+      "size": 10485760,
+      "md5": "b9e4c6032a8dd2aa8d8af956cfac4831"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part024",
+      "size": 10485760,
+      "md5": "8462807c474cd9f8c48938aca65ce742"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part025",
+      "size": 10485760,
+      "md5": "e54c4570c5711292138dcfbe58110a4b"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part026",
+      "size": 10485760,
+      "md5": "7b297570f87d91c85ed766f6496ed741"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part027",
+      "size": 10485760,
+      "md5": "84dabcc7645e9fff8521ba21fd7c24c7"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part028",
+      "size": 10485760,
+      "md5": "3837c406796ff514dfb61e6868049157"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part029",
+      "size": 10485760,
+      "md5": "fe99a6f5268cd0f46d4af062d0a2cd63"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part030",
+      "size": 10485760,
+      "md5": "fa7ca5009de211cc48abf9a356bbd00b"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part031",
+      "size": 10485760,
+      "md5": "43d098e010fe4bdb15c9d1509f93b99a"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part032",
+      "size": 10485760,
+      "md5": "7f6f27ee1c33c9e02f48836f686ef6ae"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part033",
+      "size": 10485760,
+      "md5": "b058aa99f95a8871890d40307bfad188"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part034",
+      "size": 10485760,
+      "md5": "1cb62282389a04091b62d41163302f89"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part035",
+      "size": 10485760,
+      "md5": "0710c11b63b99a61d2c7c3ec9d31aac2"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part036",
+      "size": 10485760,
+      "md5": "04dc56a1204711dcafafacd6b6bd4c0d"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part037",
+      "size": 10485760,
+      "md5": "120c5b6d288073381fd740497c4fb0aa"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part038",
+      "size": 10485760,
+      "md5": "ec1301321fb44b4a06b2e26c74989466"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part039",
+      "size": 10485760,
+      "md5": "c27353259cc6aeacb5d6da1ee3536d7a"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part040",
+      "size": 10485760,
+      "md5": "36c5b035ee4a870e9f16d7a578b24884"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part041",
+      "size": 10485760,
+      "md5": "c0049d719461ef40b8b8d52a23387eb7"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part042",
+      "size": 10485760,
+      "md5": "15d02e8e781e8a1f2f775a20b2e3b7ac"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part043",
+      "size": 10485760,
+      "md5": "df6233145eec2a96d6dec7e384a55bac"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part044",
+      "size": 10485760,
+      "md5": "06687b45fb01cc78652bc8f053bfd3a1"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part045",
+      "size": 10485760,
+      "md5": "ffee75171f743f3d62fa5c2051f109b6"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part046",
+      "size": 10485760,
+      "md5": "452f8eb24a86bb39c337b2fc44db1fc5"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part047",
+      "size": 10485760,
+      "md5": "fe6d68bc48bd8e6ca6a16d16ca2907c1"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part048",
+      "size": 10485760,
+      "md5": "579eb92739ac0269576bb6d0f36c8f8d"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part049",
+      "size": 10485760,
+      "md5": "5cc43aa6147daed7db11cc2ddce6feb1"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part050",
+      "size": 10485760,
+      "md5": "71e0afbdf46d8a7fef258949750e449d"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part051",
+      "size": 10485760,
+      "md5": "357c63554b9b73c8b02312c6041c1ada"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part052",
+      "size": 10485760,
+      "md5": "11bcd0ab6ea758ab7443de01565a3a72"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part053",
+      "size": 10485760,
+      "md5": "d348ba9187b6fcc7d9a5670565d6a830"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part054",
+      "size": 10485760,
+      "md5": "a636d596d03c1db62bfb5b86191a0bf4"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part055",
+      "size": 10485760,
+      "md5": "bb2326f7ac65519ac356fd432eaf0f2b"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part056",
+      "size": 10485760,
+      "md5": "d0556d3f7efe0aad50b68f84bc8c31c9"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part057",
+      "size": 10485760,
+      "md5": "a7f2e937f36717fce6874515b332e08f"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part058",
+      "size": 10485760,
+      "md5": "a3656803047989a0fea2f898acfc61de"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part059",
+      "size": 10485760,
+      "md5": "c6c4330cd00d6004eaca85822ecb5b64"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part060",
+      "size": 10485760,
+      "md5": "c2f3374bf6bed7ea5ee5b62d13b31f2d"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part061",
+      "size": 10485760,
+      "md5": "20a814d60e4a8529e75bd648d3a5752e"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part062",
+      "size": 10485760,
+      "md5": "e16cb597375c0f99dbb850d1a299e96a"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part063",
+      "size": 10485760,
+      "md5": "d328e12fce05a9801464a6f7c0a2c851"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part064",
+      "size": 10485760,
+      "md5": "ba27061fbc2b3a50bf3c2770c0772c7f"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part065",
+      "size": 10485760,
+      "md5": "88abcf5e6fe339f1cf68c572012b2718"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part066",
+      "size": 10485760,
+      "md5": "19469970a1f582841e378466bf09dd9d"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part067",
+      "size": 10485760,
+      "md5": "459dd1cf8a670ceba7d553e98ae16b5f"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part068",
+      "size": 10485760,
+      "md5": "be4399b2e730680883e8e460da2c0abf"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part069",
+      "size": 10485760,
+      "md5": "a6b68742cc86e3f0ace3e3864f8cfd6e"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part070",
+      "size": 10485760,
+      "md5": "cd608f6ca9f7b02aa3dbcd93dce312ca"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part071",
+      "size": 10485760,
+      "md5": "bf6ff9a04f6ba0168f2423ecdf320ef0"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part072",
+      "size": 10485760,
+      "md5": "8b589214135cdc5443457918c7f09c81"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part073",
+      "size": 10485760,
+      "md5": "35203766c1aa77b090afe3c45f8b84b8"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part074",
+      "size": 10485760,
+      "md5": "0cebb55a9f1c12449d8fb54c93028da3"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part075",
+      "size": 10485760,
+      "md5": "fe425a246463b68548e0a597dc9d8b4d"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part076",
+      "size": 10485760,
+      "md5": "c64bcf5b256dff1f60b6a28fc240d4d7"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part077",
+      "size": 10485760,
+      "md5": "65c2b1bac5bfb668e3588a80528bf5f7"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part078",
+      "size": 10485760,
+      "md5": "277c0c820df931fc2c6f96e81665bc5b"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part079",
+      "size": 10485760,
+      "md5": "b4021fd8735bec8cf38f7f3da53020b8"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part080",
+      "size": 10485760,
+      "md5": "5763d7974739d88ca4a4a53b5586c00e"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part081",
+      "size": 10485760,
+      "md5": "0ba714ee0ffe4f891e5f0d393e9f703f"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part082",
+      "size": 10485760,
+      "md5": "b1bd98c1288286026cb2196bc5554356"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part083",
+      "size": 10485760,
+      "md5": "662f0075c26b8e272423978d22c6b3a3"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part084",
+      "size": 10485760,
+      "md5": "4f67f5df414e40376bc0f1a9b652f8b2"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part085",
+      "size": 10485760,
+      "md5": "53b2f9e9b3b5e61ae838f4bdc70b0957"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part086",
+      "size": 10485760,
+      "md5": "c981184880bfe4497e24eb3dfa861d03"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part087",
+      "size": 10485760,
+      "md5": "e183f81109994fabd3a46e96aa72a87a"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part088",
+      "size": 10485760,
+      "md5": "72730f63d2beb5d35f63104df2440437"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part089",
+      "size": 10485760,
+      "md5": "3250e455285259b335cb0f9b666d35ae"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part090",
+      "size": 10485760,
+      "md5": "5bd06c84a876c21d23477f4cdf3fc487"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part091",
+      "size": 10485760,
+      "md5": "b10b54f10591f3c06c3cfdf1175d19d1"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part092",
+      "size": 10485760,
+      "md5": "1ed173a932122145309cb8c66da130d1"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part093",
+      "size": 10485760,
+      "md5": "b4c9968895f26726965d84affdcfd60c"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part094",
+      "size": 10485760,
+      "md5": "2567c8c1d3a20b059d59e390020c0466"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part095",
+      "size": 10485760,
+      "md5": "3bf15122fb76e12933950d6cd6b74525"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part096",
+      "size": 10485760,
+      "md5": "891cca417c947d56b50c94ebd9ed6c7a"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part097",
+      "size": 10485760,
+      "md5": "3c71dce45312f64bf679afdaeb7d119e"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part098",
+      "size": 10485760,
+      "md5": "ed9a6acfbdff6dab4911bd7b807ad327"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part099",
+      "size": 10485760,
+      "md5": "9748c0d7d5c1e53dab9f080f6ebe96cb"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part100",
+      "size": 10485760,
+      "md5": "ad504a493421a7be4c7b0aab9015ea1e"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part101",
+      "size": 10485760,
+      "md5": "f631bb0fa686ea055552c0e041e65bcd"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part102",
+      "size": 10485760,
+      "md5": "d6e15a0a9e62d96e3cf9d9487a0662bf"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part103",
+      "size": 10485760,
+      "md5": "b81c109d4eef12d338bf19ac5a94c06f"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part104",
+      "size": 10485760,
+      "md5": "89674f6c58ab0832850d37894dc5b688"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part105",
+      "size": 10485760,
+      "md5": "d26047cd2fec13be1fcadf47bc94dc06"
+    },
+    {
+      "name": "star-ocean-second-evolution-usa.zip.part106",
+      "size": 2297069,
+      "md5": "7354f730a133b5bb43262cee905cf45c"
+    }
+  ]
+}
