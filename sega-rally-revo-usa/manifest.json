@@ -1,0 +1,96 @@
+{
+  "name": "Sega Rally Revo (USA)",
+  "system": "psp",
+  "file": "sega-rally-revo-usa.zip",
+  "size": 171379034,
+  "md5": "1359691edc5fe1eefacae39d24ee13eb",
+  "uncompressedSize": 197263360,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "sega-rally-revo-usa.zip.part000",
+      "size": 10485760,
+      "md5": "4608b66cb070cbacc194e65f2b7cf4b2"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part001",
+      "size": 10485760,
+      "md5": "5dae2e052b2f94585dbbbd37a0d2a7d5"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part002",
+      "size": 10485760,
+      "md5": "912d21c50dad5c424e1fd3109c8a7a23"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part003",
+      "size": 10485760,
+      "md5": "8448e2c9ccdfff2408a529123bd0f04b"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part004",
+      "size": 10485760,
+      "md5": "c089e5e177fc208a9fc51943bccb3a58"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part005",
+      "size": 10485760,
+      "md5": "cda4114f1363caac5aabc34daa0d7355"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part006",
+      "size": 10485760,
+      "md5": "7390f00dcd1b613f9d152ddf2f3e42d8"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part007",
+      "size": 10485760,
+      "md5": "55c76fecc7b3006d16b0baa3e1df28f5"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part008",
+      "size": 10485760,
+      "md5": "de0e2c9125f0cbfd54131aa835c18090"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part009",
+      "size": 10485760,
+      "md5": "e7c3bb881f01eeb8287e781594e0ea42"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part010",
+      "size": 10485760,
+      "md5": "43fbda3091dac0103d27a7c7a9b17ae9"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part011",
+      "size": 10485760,
+      "md5": "2c5c36648678edf007a26a78a0739fd5"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part012",
+      "size": 10485760,
+      "md5": "004c075b5c1cec39252441466c2d2493"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part013",
+      "size": 10485760,
+      "md5": "dd4dd9a5a70bb8a911732726fc2f7515"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part014",
+      "size": 10485760,
+      "md5": "2fdfdab10a10eaae5016ce311bed4c00"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part015",
+      "size": 10485760,
+      "md5": "ecf565877f2b919cd2912f4700b27885"
+    },
+    {
+      "name": "sega-rally-revo-usa.zip.part016",
+      "size": 3606874,
+      "md5": "43cd9a9a5b6b2f84c296acb7730e2609"
+    }
+  ]
+}
