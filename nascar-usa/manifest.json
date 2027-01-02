@@ -1,0 +1,306 @@
+{
+  "name": "NASCAR (USA)",
+  "system": "psp",
+  "file": "nascar-usa.zip",
+  "size": 614164961,
+  "md5": "71a3cb5f5db01cfaa993cbd8be563ab3",
+  "uncompressedSize": 737935360,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "nascar-usa.zip.part000",
+      "size": 10485760,
+      "md5": "bc6c7aaa6113d95f41d3b460128bc9bc"
+    },
+    {
+      "name": "nascar-usa.zip.part001",
+      "size": 10485760,
+      "md5": "a2ba504755d01680d824a4f745ef7c5e"
+    },
+    {
+      "name": "nascar-usa.zip.part002",
+      "size": 10485760,
+      "md5": "279017e23f1286936fbe8817138e58a8"
+    },
+    {
+      "name": "nascar-usa.zip.part003",
+      "size": 10485760,
+      "md5": "e4179707aafbf5ba7ac466a6afa00909"
+    },
+    {
+      "name": "nascar-usa.zip.part004",
+      "size": 10485760,
+      "md5": "8fd0b3b2b7b43c2f17bbc61eea82bcd9"
+    },
+    {
+      "name": "nascar-usa.zip.part005",
+      "size": 10485760,
+      "md5": "852319bcbb1ccc2c573fef20dc1cda66"
+    },
+    {
+      "name": "nascar-usa.zip.part006",
+      "size": 10485760,
+      "md5": "9821018eed0c3cf5af3191ae3b138756"
+    },
+    {
+      "name": "nascar-usa.zip.part007",
+      "size": 10485760,
+      "md5": "908df51aeffaa18acbb8e6a4cd3a299b"
+    },
+    {
+      "name": "nascar-usa.zip.part008",
+      "size": 10485760,
+      "md5": "21c42c908864ddc2fb63ec748b99b160"
+    },
+    {
+      "name": "nascar-usa.zip.part009",
+      "size": 10485760,
+      "md5": "f7a53eb6f5928ff6a44e8154a809b1ce"
+    },
+    {
+      "name": "nascar-usa.zip.part010",
+      "size": 10485760,
+      "md5": "f19500dca5ff3776def0072fe65ff1c6"
+    },
+    {
+      "name": "nascar-usa.zip.part011",
+      "size": 10485760,
+      "md5": "dae1a623fb122ee360cdf18007174224"
+    },
+    {
+      "name": "nascar-usa.zip.part012",
+      "size": 10485760,
+      "md5": "81d3912bd164ba2d1b9d9760572062a4"
+    },
+    {
+      "name": "nascar-usa.zip.part013",
+      "size": 10485760,
+      "md5": "ad6e6e44a56cb5ce768a5ea35ec0d010"
+    },
+    {
+      "name": "nascar-usa.zip.part014",
+      "size": 10485760,
+      "md5": "2cd921c304a1d7a41af28f1a766243b2"
+    },
+    {
+      "name": "nascar-usa.zip.part015",
+      "size": 10485760,
+      "md5": "fe9e3d95a14e6322d6648e6ccfbeb064"
+    },
+    {
+      "name": "nascar-usa.zip.part016",
+      "size": 10485760,
+      "md5": "de0c41517571732b6692faa8a6d0de33"
+    },
+    {
+      "name": "nascar-usa.zip.part017",
+      "size": 10485760,
+      "md5": "1283fc2fb6292a6fe785e71b9b34e083"
+    },
+    {
+      "name": "nascar-usa.zip.part018",
+      "size": 10485760,
+      "md5": "58a44e2e64bb0ae3cb9195d34df5fee4"
+    },
+    {
+      "name": "nascar-usa.zip.part019",
+      "size": 10485760,
+      "md5": "0b6ed49957cb6303c99d57b116b7fbb6"
+    },
+    {
+      "name": "nascar-usa.zip.part020",
+      "size": 10485760,
+      "md5": "d8b14178ee52ccd69fad3634936fcf8c"
+    },
+    {
+      "name": "nascar-usa.zip.part021",
+      "size": 10485760,
+      "md5": "3176539f8f4c73ec0b231699c8d5d622"
+    },
+    {
+      "name": "nascar-usa.zip.part022",
+      "size": 10485760,
+      "md5": "490d9f5585bb8e429ad0fc6e6e4de415"
+    },
+    {
+      "name": "nascar-usa.zip.part023",
+      "size": 10485760,
+      "md5": "238119a872a98831f6eadef16d91a0a5"
+    },
+    {
+      "name": "nascar-usa.zip.part024",
+      "size": 10485760,
+      "md5": "349601139215690a36a60d18b379b190"
+    },
+    {
+      "name": "nascar-usa.zip.part025",
+      "size": 10485760,
+      "md5": "59f33d5f84faea3e9aaa05e0e39d13dd"
+    },
+    {
+      "name": "nascar-usa.zip.part026",
+      "size": 10485760,
+      "md5": "cdfe442a29d99733936aeae08025c007"
+    },
+    {
+      "name": "nascar-usa.zip.part027",
+      "size": 10485760,
+      "md5": "8c430052a4c1a2afc9b99499258aa959"
+    },
+    {
+      "name": "nascar-usa.zip.part028",
+      "size": 10485760,
+      "md5": "ea6b8082365662c7acfc28f681b14ab6"
+    },
+    {
+      "name": "nascar-usa.zip.part029",
+      "size": 10485760,
+      "md5": "6028df6a72628401a00d6e0c8bcfa7b9"
+    },
+    {
+      "name": "nascar-usa.zip.part030",
+      "size": 10485760,
+      "md5": "1c8773da389006e52d49c3935574318c"
+    },
+    {
+      "name": "nascar-usa.zip.part031",
+      "size": 10485760,
+      "md5": "4c79f21eb827989cc9f015052cf29249"
+    },
+    {
+      "name": "nascar-usa.zip.part032",
+      "size": 10485760,
+      "md5": "5333939e417cd71112fea030f4e3cd1b"
+    },
+    {
+      "name": "nascar-usa.zip.part033",
+      "size": 10485760,
+      "md5": "e19888fad50fee74eecfb15ee1488845"
+    },
+    {
+      "name": "nascar-usa.zip.part034",
+      "size": 10485760,
+      "md5": "229675eacdc3da25728dbf6517acb0c1"
+    },
+    {
+      "name": "nascar-usa.zip.part035",
+      "size": 10485760,
+      "md5": "1a630a99b69e12dc162b71f617b7060d"
+    },
+    {
+      "name": "nascar-usa.zip.part036",
+      "size": 10485760,
+      "md5": "1b6296e1a254b63286ee407af7ba938d"
+    },
+    {
+      "name": "nascar-usa.zip.part037",
+      "size": 10485760,
+      "md5": "161f79020f98f77decbcd219b3c36120"
+    },
+    {
+      "name": "nascar-usa.zip.part038",
+      "size": 10485760,
+      "md5": "b6028355088fe6c38f99a50e26fde389"
+    },
+    {
+      "name": "nascar-usa.zip.part039",
+      "size": 10485760,
+      "md5": "3d8188bc22ec4c318343eb3d01c6e2ac"
+    },
+    {
+      "name": "nascar-usa.zip.part040",
+      "size": 10485760,
+      "md5": "d04a603c679e6b6262598ab6ce976798"
+    },
+    {
+      "name": "nascar-usa.zip.part041",
+      "size": 10485760,
+      "md5": "b2b249c2de4c5fd33b19e8116f4031f4"
+    },
+    {
+      "name": "nascar-usa.zip.part042",
+      "size": 10485760,
+      "md5": "e6e35a70f3094f942d2e0d86d349377c"
+    },
+    {
+      "name": "nascar-usa.zip.part043",
+      "size": 10485760,
+      "md5": "e0eb1c34466c51cdc36abacb35d98019"
+    },
+    {
+      "name": "nascar-usa.zip.part044",
+      "size": 10485760,
+      "md5": "ac924326c3e827af63953d5ad1a0e638"
+    },
+    {
+      "name": "nascar-usa.zip.part045",
+      "size": 10485760,
+      "md5": "bea0013ffce060587554dbc829329b05"
+    },
+    {
+      "name": "nascar-usa.zip.part046",
+      "size": 10485760,
+      "md5": "9af4aa168804448a82c78ed24d0cf08d"
+    },
+    {
+      "name": "nascar-usa.zip.part047",
+      "size": 10485760,
+      "md5": "d8026b9cf05618c7bd59f9ded4ebb6d9"
+    },
+    {
+      "name": "nascar-usa.zip.part048",
+      "size": 10485760,
+      "md5": "46c614a6dffc904270ae2a89131c280f"
+    },
+    {
+      "name": "nascar-usa.zip.part049",
+      "size": 10485760,
+      "md5": "9d63c38b1bb68088f61aa7687b44c27c"
+    },
+    {
+      "name": "nascar-usa.zip.part050",
+      "size": 10485760,
+      "md5": "049b72e47d6b8774469965cd100a50d0"
+    },
+    {
+      "name": "nascar-usa.zip.part051",
+      "size": 10485760,
+      "md5": "9a2892611dc44f96b1c7fc97e27dc56f"
+    },
+    {
+      "name": "nascar-usa.zip.part052",
+      "size": 10485760,
+      "md5": "d6fc511cbd8985be7c7b751a8f52ca9c"
+    },
+    {
+      "name": "nascar-usa.zip.part053",
+      "size": 10485760,
+      "md5": "19cd868e672bf843fd0c048e8027f532"
+    },
+    {
+      "name": "nascar-usa.zip.part054",
+      "size": 10485760,
+      "md5": "1d01cb474cf2bcabb1b93c2358c06cfb"
+    },
+    {
+      "name": "nascar-usa.zip.part055",
+      "size": 10485760,
+      "md5": "030533accc91c5b233ad0e92ba6da08a"
+    },
+    {
+      "name": "nascar-usa.zip.part056",
+      "size": 10485760,
+      "md5": "f73a8eb5789eeb72e344e41caaff6664"
+    },
+    {
+      "name": "nascar-usa.zip.part057",
+      "size": 10485760,
+      "md5": "c9bdc0ecab2a02caaaad161016fc02e8"
+    },
+    {
+      "name": "nascar-usa.zip.part058",
+      "size": 5990881,
+      "md5": "58a7b49d6e4b4cfeb2774fd6394dc7d6"
+    }
+  ]
+}
