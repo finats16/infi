@@ -1,0 +1,636 @@
+{
+  "name": "LEGO Harry Potter - Years 5-7 (USA) (EnFrEsPt)",
+  "system": "psp",
+  "file": "lego-harry-potter-years-5-7-usa-enfrespt.zip",
+  "size": 1301503405,
+  "md5": "e742ea554b1c29bdbd8d848849bf56a1",
+  "uncompressedSize": 1513422848,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part000",
+      "size": 10485760,
+      "md5": "115df6913986f14cb446c17097358314"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part001",
+      "size": 10485760,
+      "md5": "146d7269fdfe956926ee404a328194b9"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part002",
+      "size": 10485760,
+      "md5": "d439d341b11e20586eed3be9e20307f7"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part003",
+      "size": 10485760,
+      "md5": "7fe49a49cc4951dcf8dc93cebf04f4cb"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part004",
+      "size": 10485760,
+      "md5": "9a0be82f0c89c0c83ee72d4fa1369012"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part005",
+      "size": 10485760,
+      "md5": "12d0c8d0cfbcc187df2039f7a2444c15"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part006",
+      "size": 10485760,
+      "md5": "6c3d7053eb5ce4337ef54ee314e03b81"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part007",
+      "size": 10485760,
+      "md5": "d5c987387fa072079d1de10bc28d047a"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part008",
+      "size": 10485760,
+      "md5": "86ca9cdb42560efa3dc4450ef291e238"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part009",
+      "size": 10485760,
+      "md5": "5a3033c15dc3a58681217b4d87d78723"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part010",
+      "size": 10485760,
+      "md5": "a3486f0dc1df788dc7c9a42cff08f667"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part011",
+      "size": 10485760,
+      "md5": "1a77d08033d2c17180dbd959140abbe2"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part012",
+      "size": 10485760,
+      "md5": "86aec096b15477470c37632fe5916a39"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part013",
+      "size": 10485760,
+      "md5": "f5b03aa7c936c3175de456517528b2a0"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part014",
+      "size": 10485760,
+      "md5": "d4d84e9fe7132eb52f47f94d03be7946"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part015",
+      "size": 10485760,
+      "md5": "e26f13c49a417944c13a0051d88023b6"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part016",
+      "size": 10485760,
+      "md5": "3b70d3d51ab52cdd317120ab210bc97b"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part017",
+      "size": 10485760,
+      "md5": "9cb8ac3156d3717789a1fff2ee3a71b1"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part018",
+      "size": 10485760,
+      "md5": "1fb5f11f82e74da6769a949f16988182"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part019",
+      "size": 10485760,
+      "md5": "dcc2bbf9c7cc5ec9c46fb86496e2e868"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part020",
+      "size": 10485760,
+      "md5": "a37dc3b33e3b2e2617390ed69b8d0b63"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part021",
+      "size": 10485760,
+      "md5": "f832f74c480f958f8f4e63159044f6c1"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part022",
+      "size": 10485760,
+      "md5": "4c01cf970a6c36fc50a23e60d8f938dc"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part023",
+      "size": 10485760,
+      "md5": "4548774cb268c2316e5e896b15ecccfa"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part024",
+      "size": 10485760,
+      "md5": "18dcd6a66ff2c816e96e161f95581d1e"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part025",
+      "size": 10485760,
+      "md5": "0b9345470107c064b08e26ad5c62bf85"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part026",
+      "size": 10485760,
+      "md5": "55180fb93d9d3c7165a936d3a4e41d17"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part027",
+      "size": 10485760,
+      "md5": "e18ada5449ef705326e9add13dbebbb2"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part028",
+      "size": 10485760,
+      "md5": "71c2539d43244de0b9e86999906b0a5d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part029",
+      "size": 10485760,
+      "md5": "b165e5825e8533ba4741fad372cb2cf0"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part030",
+      "size": 10485760,
+      "md5": "6997da5ce26a9c82ec03c023bac36c64"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part031",
+      "size": 10485760,
+      "md5": "10816d3fb66c05e22c4f35cf1fb67830"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part032",
+      "size": 10485760,
+      "md5": "505601b09159b69c7a182214934f264f"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part033",
+      "size": 10485760,
+      "md5": "81dc72f266dda9f8b67c2f1aaea72e34"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part034",
+      "size": 10485760,
+      "md5": "33d74122b0d18015c9b25a94588b0e0d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part035",
+      "size": 10485760,
+      "md5": "880abf635fbdb40a3b5347d8984dbd24"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part036",
+      "size": 10485760,
+      "md5": "89d3d43696579e189ce00f2f7a403d12"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part037",
+      "size": 10485760,
+      "md5": "e9a8b5e2ffd26d5ea36dcd4a25b831c3"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part038",
+      "size": 10485760,
+      "md5": "ae5fce3c70f4e8618f8ade4d163b6424"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part039",
+      "size": 10485760,
+      "md5": "4c535119e41c6352931a858996969da8"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part040",
+      "size": 10485760,
+      "md5": "847c5d4564062702d3e03593c5a73117"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part041",
+      "size": 10485760,
+      "md5": "e0dcf2d9214a7bd1433f3d2fddb8a9af"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part042",
+      "size": 10485760,
+      "md5": "ebb77e77ab7ba56f946c493ffe36b0ab"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part043",
+      "size": 10485760,
+      "md5": "61abaa5420c30e779dabbd1d17cb303d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part044",
+      "size": 10485760,
+      "md5": "606b791ae0eac91c49c43cf1a9b21fcb"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part045",
+      "size": 10485760,
+      "md5": "e168bffa6aeddbbec33146f78541f21c"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part046",
+      "size": 10485760,
+      "md5": "16f5dafedd3c3c6d41c17c89aa965d2e"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part047",
+      "size": 10485760,
+      "md5": "5c68144ed737659b245d8c4a2965b7f8"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part048",
+      "size": 10485760,
+      "md5": "0f00978d94b1139430af592cce0c7248"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part049",
+      "size": 10485760,
+      "md5": "61a97204020d164fd38e6501031cc9cd"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part050",
+      "size": 10485760,
+      "md5": "0a231b0451d6e378504a87805b63aedc"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part051",
+      "size": 10485760,
+      "md5": "3e6ec95b9eefead5faffdaff40be0483"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part052",
+      "size": 10485760,
+      "md5": "5f8de324879564d3873d55ede7df4ad8"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part053",
+      "size": 10485760,
+      "md5": "841c493b1e3a932978b8732b6a425ebd"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part054",
+      "size": 10485760,
+      "md5": "b29d0f0278b8c5583c94cb3d9bb30364"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part055",
+      "size": 10485760,
+      "md5": "4f6c505599f890f6f09fec996cde9225"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part056",
+      "size": 10485760,
+      "md5": "0692a49e0866aef552f8dd0924122cc6"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part057",
+      "size": 10485760,
+      "md5": "5f87eb8a5fb770c38d7f9ed9f1b17632"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part058",
+      "size": 10485760,
+      "md5": "5b0b369a8abaab51bfe359389ecad67a"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part059",
+      "size": 10485760,
+      "md5": "6544184f18ab8d49c9e66d2cb7835967"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part060",
+      "size": 10485760,
+      "md5": "5b9ac303b2dfabc4cb47876e3cddeb3e"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part061",
+      "size": 10485760,
+      "md5": "70c323bcd67f89dcb659ca65f9a395f8"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part062",
+      "size": 10485760,
+      "md5": "c60e8d3581e9269962e0ca3964531bd7"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part063",
+      "size": 10485760,
+      "md5": "234179b81bb8e2ea2658530e1ad7b331"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part064",
+      "size": 10485760,
+      "md5": "538ef8ce79f3850548714089360b677d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part065",
+      "size": 10485760,
+      "md5": "c36faf6cc351222c95d9c96b20aa44e1"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part066",
+      "size": 10485760,
+      "md5": "d53706a8680ffd0e378bd1854e93cb56"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part067",
+      "size": 10485760,
+      "md5": "facbd1ded75f14a58aed8248de15abaa"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part068",
+      "size": 10485760,
+      "md5": "777368259edc7f8134d0a0e842064af1"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part069",
+      "size": 10485760,
+      "md5": "b078837b50c1cbf12fd1db94f4650dfd"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part070",
+      "size": 10485760,
+      "md5": "e565ddd3c042f0d17ae7e60449b607a3"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part071",
+      "size": 10485760,
+      "md5": "3d0a657522c832a67cd7ceedad023940"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part072",
+      "size": 10485760,
+      "md5": "46af40ba15d08e4323314468904f0d89"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part073",
+      "size": 10485760,
+      "md5": "fe7aac9dc595ccc5e48377fdc832a5f2"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part074",
+      "size": 10485760,
+      "md5": "e582f328bc226625624bd56efb6ab92d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part075",
+      "size": 10485760,
+      "md5": "77f98110e94fb432707627f7889f126a"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part076",
+      "size": 10485760,
+      "md5": "991da00426a6fa05663d83224495ba76"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part077",
+      "size": 10485760,
+      "md5": "e98cac9bd51aa9204831fe7f462ed41d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part078",
+      "size": 10485760,
+      "md5": "73d80a5c699e43f458617caa3cddd8b4"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part079",
+      "size": 10485760,
+      "md5": "71dfb620851cd50201cdb3a88556934e"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part080",
+      "size": 10485760,
+      "md5": "f0fbf2e0e29a9efb6dbc846ef3af9ea2"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part081",
+      "size": 10485760,
+      "md5": "eff0533cfa93b84502a1ff7b6a9a8285"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part082",
+      "size": 10485760,
+      "md5": "188b5dd24183da8acd29ef4c087e277a"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part083",
+      "size": 10485760,
+      "md5": "d48130fd931a9e52cb397ab32e0c4f17"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part084",
+      "size": 10485760,
+      "md5": "4ad89529f28b981f99bdd166eb8157ec"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part085",
+      "size": 10485760,
+      "md5": "68a2a6f38344bb68b13b5d6a24b8d2a9"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part086",
+      "size": 10485760,
+      "md5": "ff0a70b912fdd41848294116b7a3f975"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part087",
+      "size": 10485760,
+      "md5": "0042d543c7292432cade69a6a05cafdc"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part088",
+      "size": 10485760,
+      "md5": "659671c19c2335f857e7cdedc10b18a1"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part089",
+      "size": 10485760,
+      "md5": "168155d99f936e1839d32ab5d13753fa"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part090",
+      "size": 10485760,
+      "md5": "07c2b6a6eb9953cbd4025e34620c33a3"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part091",
+      "size": 10485760,
+      "md5": "d4e1f222b86995f2ae05eb7309fecb42"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part092",
+      "size": 10485760,
+      "md5": "e9ed99f1a3f11f02701e0b38be875bc2"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part093",
+      "size": 10485760,
+      "md5": "0e335b26d585e6eedd9ff53aabbe819d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part094",
+      "size": 10485760,
+      "md5": "a3cb5bd5c2ef8a43f671fa22b904ea5f"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part095",
+      "size": 10485760,
+      "md5": "578995d65a94a3c8d7b30f81545053eb"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part096",
+      "size": 10485760,
+      "md5": "a0fd5f7a49163298830f09cc25e98ac5"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part097",
+      "size": 10485760,
+      "md5": "383096112902fa24ca718a24a1a39384"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part098",
+      "size": 10485760,
+      "md5": "77e4911e72c1b9f1194a08627ee324df"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part099",
+      "size": 10485760,
+      "md5": "3ef6b3d19b711aecfbe8484e900258e1"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part100",
+      "size": 10485760,
+      "md5": "83d6a0fe521541ccb489dcb568032f33"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part101",
+      "size": 10485760,
+      "md5": "c9f60738d67e6779ec27d2e92dda1cc4"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part102",
+      "size": 10485760,
+      "md5": "cd2c5c0671a0b0de0ef23e36b22b7287"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part103",
+      "size": 10485760,
+      "md5": "0b01be577d47c5380fea8811ea801665"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part104",
+      "size": 10485760,
+      "md5": "58dd162bb40f86cb6d5ae7e4458a5688"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part105",
+      "size": 10485760,
+      "md5": "d3818213ee547f1aa15a3760298d8319"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part106",
+      "size": 10485760,
+      "md5": "add802cb382694ba7f519422a16210f5"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part107",
+      "size": 10485760,
+      "md5": "53109477aed0f36414258e4167b995bb"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part108",
+      "size": 10485760,
+      "md5": "0cbc7c261137ff033fd6ec0a0d503139"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part109",
+      "size": 10485760,
+      "md5": "02a9c63db607a0103e26d7f074af2049"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part110",
+      "size": 10485760,
+      "md5": "6c3fc1b1f7706ff0a2849c445457eab7"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part111",
+      "size": 10485760,
+      "md5": "0e4afdfb413250f61baaeedbd2c64bae"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part112",
+      "size": 10485760,
+      "md5": "39c15abee64b43be1ca307bec736c563"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part113",
+      "size": 10485760,
+      "md5": "50ccd06376a2f66bc41066b45f3cd495"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part114",
+      "size": 10485760,
+      "md5": "a06ea1b096856b197a7b33bd64925645"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part115",
+      "size": 10485760,
+      "md5": "96576a16bb82605c418d67fccfd499f3"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part116",
+      "size": 10485760,
+      "md5": "0d791217b1c3581a2282a534c2deab8a"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part117",
+      "size": 10485760,
+      "md5": "4caf1c1b676703e6de89e7c09372ad05"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part118",
+      "size": 10485760,
+      "md5": "5f9a6a9f2d918a32b3731b0221c40f7d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part119",
+      "size": 10485760,
+      "md5": "94491cb3fdd2c0a16d33926b33fae08b"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part120",
+      "size": 10485760,
+      "md5": "d03f2b98b0f433a1b7de6e42444f1565"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part121",
+      "size": 10485760,
+      "md5": "e1505ef7196d4d4b318ec3e0e4e079fb"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part122",
+      "size": 10485760,
+      "md5": "c3e859b2194091327eb8b564a917fe9d"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part123",
+      "size": 10485760,
+      "md5": "ae6749946f0dc1abafe016cfd7c0fe83"
+    },
+    {
+      "name": "lego-harry-potter-years-5-7-usa-enfrespt.zip.part124",
+      "size": 1269165,
+      "md5": "301dc5368559abff4a5c914709159bdd"
+    }
+  ]
+}
