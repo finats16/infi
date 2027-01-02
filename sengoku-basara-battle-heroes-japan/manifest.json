@@ -1,0 +1,696 @@
+{
+  "name": "Sengoku Basara - Battle Heroes (Japan)",
+  "system": "psp",
+  "file": "sengoku-basara-battle-heroes-japan.zip",
+  "size": 1430279472,
+  "md5": "f353f96db4e2593d00e37e105368aa0c",
+  "uncompressedSize": 1703411712,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part000",
+      "size": 10485760,
+      "md5": "3f8bbe71026b3aba88bf156b6ed90cec"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part001",
+      "size": 10485760,
+      "md5": "8b0b0f4df2b2354ddf35464c199b9f78"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part002",
+      "size": 10485760,
+      "md5": "17e610ca1bead6175258dbdab4b9ae0d"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part003",
+      "size": 10485760,
+      "md5": "92f708f0d3df59b3ab92a1e3103f1ab4"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part004",
+      "size": 10485760,
+      "md5": "6af90dfa8df1023abef58975e3ab6ea0"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part005",
+      "size": 10485760,
+      "md5": "ab5de628b30b2455acd5702ddcc49d9c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part006",
+      "size": 10485760,
+      "md5": "801fe45744e7f8a9232f2364f0a9134e"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part007",
+      "size": 10485760,
+      "md5": "9d325bd6ef90e8e38e69e753afb6755c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part008",
+      "size": 10485760,
+      "md5": "0b3ccb88598101aa42b0bacb8f5fb62b"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part009",
+      "size": 10485760,
+      "md5": "655e97327b4dfcfb4979caf179c09e90"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part010",
+      "size": 10485760,
+      "md5": "0dc025eb21071aa6e9fa78b65e4f23f9"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part011",
+      "size": 10485760,
+      "md5": "6146b6a91e27503fc682ce13821fcf84"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part012",
+      "size": 10485760,
+      "md5": "982054fccec3cb705abab58e1b9677b6"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part013",
+      "size": 10485760,
+      "md5": "2994043f95d8017e74d14878e289479c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part014",
+      "size": 10485760,
+      "md5": "359436a2c32f68eaa516e139b11efb27"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part015",
+      "size": 10485760,
+      "md5": "2b163b0c6ef64c19b575733823b9c2ee"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part016",
+      "size": 10485760,
+      "md5": "cbd64874221892b3d7145b6c732970eb"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part017",
+      "size": 10485760,
+      "md5": "59124800a2c56fc821c6d20423aac006"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part018",
+      "size": 10485760,
+      "md5": "ce9a9a549d35066b6cc97fa5024ab28c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part019",
+      "size": 10485760,
+      "md5": "7bed1f7dc9f55b1765c76103038238d5"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part020",
+      "size": 10485760,
+      "md5": "0ffb109e8e0e8d2b456e57afb4920fbc"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part021",
+      "size": 10485760,
+      "md5": "dec6945e0ffbb7ff821d77c9355968b1"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part022",
+      "size": 10485760,
+      "md5": "9ace6a89f1cc2b92da28d4570c7d8518"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part023",
+      "size": 10485760,
+      "md5": "92f91b15faaec3119bb52c417d600980"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part024",
+      "size": 10485760,
+      "md5": "e59f2eef94d92aa5c0c6f9e46419f743"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part025",
+      "size": 10485760,
+      "md5": "314155b0748d34bbf78b42ef8306867c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part026",
+      "size": 10485760,
+      "md5": "18f45757ff657017cece602a54f6d13f"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part027",
+      "size": 10485760,
+      "md5": "69ae53c656341716c71644adc8fb86e4"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part028",
+      "size": 10485760,
+      "md5": "486fdafe9bcc64221f363796e76a0d02"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part029",
+      "size": 10485760,
+      "md5": "e985019e3d18730f4566d42384a4fdd4"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part030",
+      "size": 10485760,
+      "md5": "362880c18967edcc0d416e280d408bbc"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part031",
+      "size": 10485760,
+      "md5": "07315326108e0d1a0936fe4b47dc738a"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part032",
+      "size": 10485760,
+      "md5": "eeabafe58ab0851609cf9895f1dfdbc3"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part033",
+      "size": 10485760,
+      "md5": "a2601a7a5966844c66647c57836fbecb"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part034",
+      "size": 10485760,
+      "md5": "78931963a5a32c5e38b30f61f389a21d"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part035",
+      "size": 10485760,
+      "md5": "373ca11a39ad080dbffa76d86f5afffb"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part036",
+      "size": 10485760,
+      "md5": "ad8f4e487e401ffa3913bdb6f78a3aeb"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part037",
+      "size": 10485760,
+      "md5": "6c2a08ac0c138b6d7b1b40bd49270801"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part038",
+      "size": 10485760,
+      "md5": "bc6a4466543788d45fd20ccca983a05e"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part039",
+      "size": 10485760,
+      "md5": "dc2a2adee67a5a444285d48f23255f38"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part040",
+      "size": 10485760,
+      "md5": "9ae58094d38b83e69d80292376b2549e"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part041",
+      "size": 10485760,
+      "md5": "234673fc3f1a4186d58cf51f39ec9523"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part042",
+      "size": 10485760,
+      "md5": "45ae622460db999485bcc622c018e322"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part043",
+      "size": 10485760,
+      "md5": "8ff2d57c9ff9e81e31a3aff13527292b"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part044",
+      "size": 10485760,
+      "md5": "47af0a5ecb1aeb42561aedecfc1581e2"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part045",
+      "size": 10485760,
+      "md5": "a5613c56e93cd4803df01bbba34f778b"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part046",
+      "size": 10485760,
+      "md5": "3fcd6d88719243e214fdc92ffd7a9006"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part047",
+      "size": 10485760,
+      "md5": "a86a2c981be92287109e62dd330d980c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part048",
+      "size": 10485760,
+      "md5": "5546d132bb2c2b7365d6c6d181ad0811"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part049",
+      "size": 10485760,
+      "md5": "963b9bce71f1166c5df4a740347ae8f9"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part050",
+      "size": 10485760,
+      "md5": "1d1bfa271cf03bd53d7607fa343558ed"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part051",
+      "size": 10485760,
+      "md5": "c95f784b15b1f0592c2f4ebd05a7e088"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part052",
+      "size": 10485760,
+      "md5": "37869d9d45367590f98475cbbde76fa5"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part053",
+      "size": 10485760,
+      "md5": "37bc7d5aade61cf15c6b965701ed01ab"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part054",
+      "size": 10485760,
+      "md5": "6f3baf956f6c01276b56ee56f5df086d"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part055",
+      "size": 10485760,
+      "md5": "60e94f180e0fe65141cae7736f731b14"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part056",
+      "size": 10485760,
+      "md5": "304e271781484e352aede72cd402c691"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part057",
+      "size": 10485760,
+      "md5": "932d29915c3e6f136d9bcdcfb1e12435"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part058",
+      "size": 10485760,
+      "md5": "59031d29448c7fa4ef8f0548ed14e3d9"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part059",
+      "size": 10485760,
+      "md5": "05e53f9bf990c79b4fe0fa0eef7e1904"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part060",
+      "size": 10485760,
+      "md5": "f5299515ea20cac1e93ae4935cfe3a17"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part061",
+      "size": 10485760,
+      "md5": "90c5dc61dd83974eb1fe49f87a3cd79a"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part062",
+      "size": 10485760,
+      "md5": "eb6dd8ead26bfa4daed92375222c1455"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part063",
+      "size": 10485760,
+      "md5": "3a07b1eb8b3df146c54ab53bb5ee7cfb"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part064",
+      "size": 10485760,
+      "md5": "5aa2bba8cf91b9fcd58c17a65f5edca4"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part065",
+      "size": 10485760,
+      "md5": "a3a9240b3c33d10c5dcc179071003860"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part066",
+      "size": 10485760,
+      "md5": "01232b6905b668a8ae2c7465a27a2d20"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part067",
+      "size": 10485760,
+      "md5": "c5db6318b7ee0a37fb4bb9f9e7e099aa"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part068",
+      "size": 10485760,
+      "md5": "85c8d4303da8af7002a85b45df893f07"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part069",
+      "size": 10485760,
+      "md5": "32598ffa4cc65e201f09f940f71d096c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part070",
+      "size": 10485760,
+      "md5": "cebea9baf72667e931d6f5a2c3489ef8"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part071",
+      "size": 10485760,
+      "md5": "56f954ef5b32e372a623b268784038ee"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part072",
+      "size": 10485760,
+      "md5": "27988e2328f51110283c81e32ddd2c4c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part073",
+      "size": 10485760,
+      "md5": "b93427113b66779f9f14b6e37d660681"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part074",
+      "size": 10485760,
+      "md5": "10939d3bbb91db147a7f5c6c06abefc3"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part075",
+      "size": 10485760,
+      "md5": "6768f0f23bff2afdbdb0ccf5f819a0e9"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part076",
+      "size": 10485760,
+      "md5": "f3b6d5d01b8e5ff2b6f147b8f15fa60a"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part077",
+      "size": 10485760,
+      "md5": "0300b842d618c2ea7b14ce69badcfa64"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part078",
+      "size": 10485760,
+      "md5": "abbfcde6656e73ecb978888543632a62"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part079",
+      "size": 10485760,
+      "md5": "10e616e2c8da3c42d780c6b9922fad25"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part080",
+      "size": 10485760,
+      "md5": "824b8ee5ff2d885569ab3407e3586f0c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part081",
+      "size": 10485760,
+      "md5": "0143e7d55244522e5422162a5cdcd671"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part082",
+      "size": 10485760,
+      "md5": "6ce893a62039361c593ffb67c7d86294"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part083",
+      "size": 10485760,
+      "md5": "5d757a0a237dd491aafa4edfd8edbca4"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part084",
+      "size": 10485760,
+      "md5": "037883554ae7b2256cb526f83f11d1dc"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part085",
+      "size": 10485760,
+      "md5": "71a415f87df40a28fb83c4a64fcd5106"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part086",
+      "size": 10485760,
+      "md5": "c50c8a33e5d371d0356aca4bfe18922a"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part087",
+      "size": 10485760,
+      "md5": "131491368e2b9c15fae1b112fdb3149d"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part088",
+      "size": 10485760,
+      "md5": "b2a9f39bb24303bde676bf41879c2857"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part089",
+      "size": 10485760,
+      "md5": "6a883d1520263d14a366218e959fa96a"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part090",
+      "size": 10485760,
+      "md5": "6a1bde70f19620f5217b526d300facc6"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part091",
+      "size": 10485760,
+      "md5": "e7392963b6e7ae8f935939bad4650d62"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part092",
+      "size": 10485760,
+      "md5": "2695da76408cb3c13ceea0c78acaf99c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part093",
+      "size": 10485760,
+      "md5": "c656125a40af766b43eab4964d1f9cdf"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part094",
+      "size": 10485760,
+      "md5": "2e67b7860a59c838a227824e6b8484cd"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part095",
+      "size": 10485760,
+      "md5": "760d4cf314af4f50fc76c078d527bc82"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part096",
+      "size": 10485760,
+      "md5": "f5fc83010fc433fdcce564303a687812"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part097",
+      "size": 10485760,
+      "md5": "0c1f522906dccdafc38044f7f495b8f5"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part098",
+      "size": 10485760,
+      "md5": "076d5cca179f7e2b566d026818e62b95"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part099",
+      "size": 10485760,
+      "md5": "fa24b9e2182388758f24547928a5f89c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part100",
+      "size": 10485760,
+      "md5": "ddb2952d56dd45cc5f58bdc9f4983b88"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part101",
+      "size": 10485760,
+      "md5": "bbde0f7ffee1f8648b433982ad56d8de"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part102",
+      "size": 10485760,
+      "md5": "2b951be44a82df7fb00d82baaeadc3d2"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part103",
+      "size": 10485760,
+      "md5": "03c443d9463c41a5dfb835c22551044f"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part104",
+      "size": 10485760,
+      "md5": "e8ef3541dbe29cf23b0e7c0c5b992bca"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part105",
+      "size": 10485760,
+      "md5": "bd66b278e810f33a33828de5c455e21c"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part106",
+      "size": 10485760,
+      "md5": "125c1dd7c4bdfa0648e8ed839c0706f7"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part107",
+      "size": 10485760,
+      "md5": "50d0af6acec590c9fb5aadf270b6c71e"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part108",
+      "size": 10485760,
+      "md5": "1b32902422b843076b26d412fc1e28a9"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part109",
+      "size": 10485760,
+      "md5": "d7053442ae8d5dbd0a2abad1d6744039"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part110",
+      "size": 10485760,
+      "md5": "ddf8eb8fc331f7cafaf85314dafbf76f"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part111",
+      "size": 10485760,
+      "md5": "fa52e73c61fc72918f609b23760ff361"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part112",
+      "size": 10485760,
+      "md5": "a8f006ac1c2d87ce34c0a7b840f4c758"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part113",
+      "size": 10485760,
+      "md5": "0a3df6ed669de090ad84d15514d858e6"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part114",
+      "size": 10485760,
+      "md5": "32a1a3f34e9210de871df779c4485555"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part115",
+      "size": 10485760,
+      "md5": "1baff7f277018997bda9cc6525eb17cb"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part116",
+      "size": 10485760,
+      "md5": "ca21a454c8cdd50792eeb61ba01e2076"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part117",
+      "size": 10485760,
+      "md5": "99299f1b679d054234defa85657b7216"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part118",
+      "size": 10485760,
+      "md5": "11dbe53562c2f6fc74da1bf4079b4f24"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part119",
+      "size": 10485760,
+      "md5": "ca6c1dca2e28ef916602cabe070de352"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part120",
+      "size": 10485760,
+      "md5": "c4534ab16e7e0f62825cc55e12b606ae"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part121",
+      "size": 10485760,
+      "md5": "a43350b52b68245fb2ad77436589be97"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part122",
+      "size": 10485760,
+      "md5": "0d5f3d5801d2081505a6d745974cfa20"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part123",
+      "size": 10485760,
+      "md5": "1d4f2f2e282b64c65515cd6cb81c71e2"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part124",
+      "size": 10485760,
+      "md5": "51897bc446cec6decbc2dc3afca584cd"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part125",
+      "size": 10485760,
+      "md5": "165f59b5473c6ba3e5aae54633912a41"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part126",
+      "size": 10485760,
+      "md5": "cd03adaaf21a76ca542bb94ed96f3e14"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part127",
+      "size": 10485760,
+      "md5": "b491bbc8f98e9c1b7ed0d01ea945d583"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part128",
+      "size": 10485760,
+      "md5": "6bc33ef33f3db2c2c79a46f4452d5409"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part129",
+      "size": 10485760,
+      "md5": "b6eaca677fc26dda054000fa30c52c4f"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part130",
+      "size": 10485760,
+      "md5": "4fec2bce542c054eb35f1c80cb544a9a"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part131",
+      "size": 10485760,
+      "md5": "591936bef547eb8a6a64eb3f6818811a"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part132",
+      "size": 10485760,
+      "md5": "56596ec924fd2386c8bba497877c9174"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part133",
+      "size": 10485760,
+      "md5": "d084d25f57431a73ea0deac5a11b9eb7"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part134",
+      "size": 10485760,
+      "md5": "5ff3453f61499a20278f08930ffae5c2"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part135",
+      "size": 10485760,
+      "md5": "ed7962ebfd2a44b2608f397bfc9dacd8"
+    },
+    {
+      "name": "sengoku-basara-battle-heroes-japan.zip.part136",
+      "size": 4216112,
+      "md5": "01d56443e8e6b6cb9ef0d3e25c513372"
+    }
+  ]
+}
