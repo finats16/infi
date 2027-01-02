@@ -1,0 +1,61 @@
+{
+  "name": "Dead to Rights - Reckoning (USA)",
+  "system": "psp",
+  "file": "dead-to-rights-reckoning-usa.zip",
+  "size": 101970915,
+  "md5": "70145a2e53b5a44be28e81169980044b",
+  "uncompressedSize": 193167360,
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part000",
+      "size": 10485760,
+      "md5": "b652246be4d76c155a3d6077d3117e3d"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part001",
+      "size": 10485760,
+      "md5": "2d4d61807fd5852efcc613d714755416"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part002",
+      "size": 10485760,
+      "md5": "b61936cce7d5c342dfd0f5f2ba83e896"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part003",
+      "size": 10485760,
+      "md5": "cc9f749a6b57ca26382fa84041765598"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part004",
+      "size": 10485760,
+      "md5": "feab7f487a1dbdfd69ddcade20742234"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part005",
+      "size": 10485760,
+      "md5": "51f71eabd9433dac546b839c69c0b3bd"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part006",
+      "size": 10485760,
+      "md5": "54dc0e7a6f815e84c39e425da9a2cdbd"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part007",
+      "size": 10485760,
+      "md5": "91db113f2205e62d9f2ee610d8463c42"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part008",
+      "size": 10485760,
+      "md5": "ce6fec3867a336b124dcc43a883ffd3f"
+    },
+    {
+      "name": "dead-to-rights-reckoning-usa.zip.part009",
+      "size": 7599075,
+      "md5": "9bfa421f0dcc2f3eae9293e8089d0b3c"
+    }
+  ]
+}
